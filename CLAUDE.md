@@ -68,16 +68,31 @@ see [DEVELOPMENT.md](DEVELOPMENT.md#markdown-soft-wrapping-in-the-ide) for how t
 - The `Reporter option 'alsoWithHtml' has no effect` warning printed by JS/Wasm test tasks
   comes from JetBrains' own `kotlin-web-helpers` npm package ([kotlin-web-helpers#11](https://github.com/Kotlin/kotlin-web-helpers/issues/11)) —
   nothing in this build causes it and there is no knob to suppress it, so leave it alone.
+- ABI validation uses the Kotlin Gradle plugin's built-in `abiValidation()`, not the standalone binary-compatibility-validator plugin, so `apiDump` / `apiCheck` do not exist —
+  after an intended public API change run `./gradlew updateKotlinAbi`, which rewrites both `api/*.api` (JVM) and `api/*.klib.api` (all non-JVM targets); `check` runs `checkKotlinAbi`.
 - After a fresh Gradle daemon starts, the first build reports `configuration cache cannot be reused because file '.../caches/jreleaser/jreleaser/<version>/marker.txt' has changed` —
   the JReleaser plugin bumps a banner counter in that file behind Gradle's back on every configuration,
   so the cache is invalidated once per daemon lifetime and reused normally afterwards; it is harmless.
-- `versionCatalogUpdate` reports `invocation of 'Task.project' at execution time is unsupported with the configuration cache` and discards the cache entry —
-  the version-catalog-update plugin is not configuration-cache compatible yet; the task still updates `libs.versions.toml` correctly, so ignore the warning.
-- ABI validation uses the Kotlin Gradle plugin's built-in `abiValidation()`, not the standalone binary-compatibility-validator plugin, so `apiDump` / `apiCheck` do not exist —
-  after an intended public API change run `./gradlew updateKotlinAbi`, which rewrites both `api/*.api` (JVM) and `api/*.klib.api` (all non-JVM targets); `check` runs `checkKotlinAbi`.
-
 - The Gradle configuration cache is enabled (`gradle.properties`), so a task action (`doLast { … }`) must not call a function declared in the build script — the script object is not serializable.
   Inline the logic or move the helper into `buildSrc` / an included build, and register tasks with `tasks.register(...)` rather than the `by tasks.registering` delegate.
+- `@DataApi` classes must live in `commonMain`: the plugin generates their builders in one KSP pass over the common code, and it reports a class in any other source set as having no builder.
+- Every non-JVM target this module declares must also be published by the `@DataApi` annotations (`xemantic-kotlin-data-api-annotations`, added by its Gradle plugin), or dependency resolution fails for that target —
+  this is why the `androidNative*` targets were dropped.
+- The serialization reuses the codec machinery of xemantic-json-schema (`ObjectCodec`, `Keyword`, the strict serializers, `keepingNumbers()`),
+  which it exposes only behind the `@InternalJsonSchemaApi` opt-in — so a change of it is made in xemantic-json-schema, and both projects have to build after it.
+  Decoding has to be lenient per field — a value of a wrong type goes to `unknownProperties` instead of failing the whole document —
+  and the strict primitive serializers keep kotlinx's coercion (e.g. `"5"` to a `Long`) from breaking the lossless round trip.
+  A new field needs a property in the class, an entry in its codec (`Serialization.kt`), and, when it holds objects or schemas, a visit in `DiagnosticsCollector` (`Diagnostics.kt`), or `diagnostics()` misses what is inside.
+- A field of a value which is not a Kotlin model object (an `example`, a link `parameter`) has to use `JsonValueSerializer`, not the plain `JsonElement` serializer:
+  kotlinx.serialization encodes a decoded number literal by its parsed value, so `1.0` becomes `1` on JS — only a JS test run shows it.
+- xemantic-json-schema is consumed as a released version from Maven Central (`xemanticJsonSchema` in `gradle/libs.versions.toml`), not as a composite build —
+  so a change this project needs there has to be released first, or tried out locally with a temporary `includeBuild("../xemantic-json-schema")` in `settings.gradle.kts` that must not be committed.
+- `CorpusTest` pins what the OpenAI specification (OpenAPI 3.0) uses beyond JSON Schema 2020-12 and the keywords OpenAPI adds (`OPENAI_DIAGNOSTICS`) —
+  none of it is at the document level, so a change of these numbers is a change of how the model reads real-world specifications, not noise.
+- `JsonSchema` declares the keywords of JSON Schema only, and never gains one for the sake of OpenAPI:
+  a keyword OpenAPI adds to its Schema Object stays in the `unknownProperties` of the schema,
+  and is declared here as a `SchemaKeyword` (`SchemaKeywords.kt`), with extension properties on `JsonSchema` and `JsonSchemaBuilder`, and an entry in `OpenApiVocabulary` —
+  without the latter `diagnostics()` reports it as unknown.
 - A `Regex` used with `matches()` in `commonMain` must be explicitly anchored (`^(?:a|b)$`) when it contains a top-level alternation:
   Kotlin/JS resolves `matches` through the leftmost match, so the first branch wins on a prefix and the whole-input check fails (`0x1F` matched `[0-9]+|0x[0-9a-fA-F]+` as `0`) — the JVM backtracks across the branches and never shows it,
   so a JVM-only test run is not enough evidence for a regex change.

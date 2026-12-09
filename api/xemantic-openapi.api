@@ -1,0 +1,1245 @@
+public final class com/xemantic/openapi/Callback : com/xemantic/openapi/Referenceable {
+	public static final field Companion Lcom/xemantic/openapi/Callback$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getPathItems ()Ljava/util/Map;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Callback$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/CallbackBuilder {
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getPathItems ()Ljava/util/Map;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setPathItems (Ljava/util/Map;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/CallbackBuilderKt {
+	public static final fun Callback (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Callback;
+	public static final fun copy (Lcom/xemantic/openapi/Callback;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Callback;
+}
+
+public final class com/xemantic/openapi/Components {
+	public static final field Companion Lcom/xemantic/openapi/Components$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getCallbacks ()Ljava/util/Map;
+	public final fun getExamples ()Ljava/util/Map;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getHeaders ()Ljava/util/Map;
+	public final fun getLinks ()Ljava/util/Map;
+	public final fun getMediaTypes ()Ljava/util/Map;
+	public final fun getParameters ()Ljava/util/Map;
+	public final fun getPathItems ()Ljava/util/Map;
+	public final fun getRequestBodies ()Ljava/util/Map;
+	public final fun getResponses ()Ljava/util/Map;
+	public final fun getSchemas ()Ljava/util/Map;
+	public final fun getSecuritySchemes ()Ljava/util/Map;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Components$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/ComponentsBuilder {
+	public final fun getCallbacks ()Ljava/util/Map;
+	public final fun getExamples ()Ljava/util/Map;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getHeaders ()Ljava/util/Map;
+	public final fun getLinks ()Ljava/util/Map;
+	public final fun getMediaTypes ()Ljava/util/Map;
+	public final fun getParameters ()Ljava/util/Map;
+	public final fun getPathItems ()Ljava/util/Map;
+	public final fun getRequestBodies ()Ljava/util/Map;
+	public final fun getResponses ()Ljava/util/Map;
+	public final fun getSchemas ()Ljava/util/Map;
+	public final fun getSecuritySchemes ()Ljava/util/Map;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setCallbacks (Ljava/util/Map;)V
+	public final fun setExamples (Ljava/util/Map;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setHeaders (Ljava/util/Map;)V
+	public final fun setLinks (Ljava/util/Map;)V
+	public final fun setMediaTypes (Ljava/util/Map;)V
+	public final fun setParameters (Ljava/util/Map;)V
+	public final fun setPathItems (Ljava/util/Map;)V
+	public final fun setRequestBodies (Ljava/util/Map;)V
+	public final fun setResponses (Ljava/util/Map;)V
+	public final fun setSchemas (Ljava/util/Map;)V
+	public final fun setSecuritySchemes (Ljava/util/Map;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/ComponentsBuilderKt {
+	public static final fun Components (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Components;
+	public static final fun copy (Lcom/xemantic/openapi/Components;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Components;
+}
+
+public final class com/xemantic/openapi/Contact {
+	public static final field Companion Lcom/xemantic/openapi/Contact$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getEmail ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getUrl ()Ljava/lang/String;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Contact$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/ContactBuilder {
+	public final fun getEmail ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getUrl ()Ljava/lang/String;
+	public final fun setEmail (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setName (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+	public final fun setUrl (Ljava/lang/String;)V
+}
+
+public final class com/xemantic/openapi/ContactBuilderKt {
+	public static final fun Contact (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Contact;
+	public static final fun copy (Lcom/xemantic/openapi/Contact;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Contact;
+}
+
+public final class com/xemantic/openapi/DiagnosticsKt {
+	public static final fun diagnostics (Lcom/xemantic/openapi/OpenApi;)Ljava/util/List;
+}
+
+public final class com/xemantic/openapi/Discriminator {
+	public static final field Companion Lcom/xemantic/openapi/Discriminator$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getDefaultMapping ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getMapping ()Ljava/util/Map;
+	public final fun getPropertyName ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Discriminator$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/DiscriminatorBuilder {
+	public final fun getDefaultMapping ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getMapping ()Ljava/util/Map;
+	public final fun getPropertyName ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setDefaultMapping (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setMapping (Ljava/util/Map;)V
+	public final fun setPropertyName (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/DiscriminatorBuilderKt {
+	public static final fun Discriminator (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Discriminator;
+	public static final fun copy (Lcom/xemantic/openapi/Discriminator;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Discriminator;
+}
+
+public final class com/xemantic/openapi/Encoding {
+	public static final field Companion Lcom/xemantic/openapi/Encoding$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getAllowReserved ()Ljava/lang/Boolean;
+	public final fun getContentType ()Ljava/lang/String;
+	public final fun getEncoding ()Ljava/util/Map;
+	public final fun getExplode ()Ljava/lang/Boolean;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getHeaders ()Ljava/util/Map;
+	public final fun getItemEncoding ()Lcom/xemantic/openapi/Encoding;
+	public final fun getPrefixEncoding ()Ljava/util/List;
+	public final fun getStyle ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Encoding$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/EncodingBuilder {
+	public final fun getAllowReserved ()Ljava/lang/Boolean;
+	public final fun getContentType ()Ljava/lang/String;
+	public final fun getEncoding ()Ljava/util/Map;
+	public final fun getExplode ()Ljava/lang/Boolean;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getHeaders ()Ljava/util/Map;
+	public final fun getItemEncoding ()Lcom/xemantic/openapi/Encoding;
+	public final fun getPrefixEncoding ()Ljava/util/List;
+	public final fun getStyle ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setAllowReserved (Ljava/lang/Boolean;)V
+	public final fun setContentType (Ljava/lang/String;)V
+	public final fun setEncoding (Ljava/util/Map;)V
+	public final fun setExplode (Ljava/lang/Boolean;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setHeaders (Ljava/util/Map;)V
+	public final fun setItemEncoding (Lcom/xemantic/openapi/Encoding;)V
+	public final fun setPrefixEncoding (Ljava/util/List;)V
+	public final fun setStyle (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/EncodingBuilderKt {
+	public static final fun Encoding (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Encoding;
+	public static final fun copy (Lcom/xemantic/openapi/Encoding;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Encoding;
+}
+
+public final class com/xemantic/openapi/Example : com/xemantic/openapi/Referenceable {
+	public static final field Companion Lcom/xemantic/openapi/Example$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getDataValue ()Lkotlinx/serialization/json/JsonElement;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getExternalValue ()Ljava/lang/String;
+	public final fun getSerializedValue ()Ljava/lang/String;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getValue ()Lkotlinx/serialization/json/JsonElement;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Example$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/ExampleBuilder {
+	public final fun getDataValue ()Lkotlinx/serialization/json/JsonElement;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getExternalValue ()Ljava/lang/String;
+	public final fun getSerializedValue ()Ljava/lang/String;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getValue ()Lkotlinx/serialization/json/JsonElement;
+	public final fun setDataValue (Lkotlinx/serialization/json/JsonElement;)V
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setExternalValue (Ljava/lang/String;)V
+	public final fun setSerializedValue (Ljava/lang/String;)V
+	public final fun setSummary (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+	public final fun setValue (Lkotlinx/serialization/json/JsonElement;)V
+}
+
+public final class com/xemantic/openapi/ExampleBuilderKt {
+	public static final fun Example (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Example;
+	public static final fun copy (Lcom/xemantic/openapi/Example;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Example;
+}
+
+public final class com/xemantic/openapi/ExternalDocumentation {
+	public static final field Companion Lcom/xemantic/openapi/ExternalDocumentation$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getUrl ()Ljava/lang/String;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/ExternalDocumentation$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/ExternalDocumentationBuilder {
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getUrl ()Ljava/lang/String;
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+	public final fun setUrl (Ljava/lang/String;)V
+}
+
+public final class com/xemantic/openapi/ExternalDocumentationBuilderKt {
+	public static final fun ExternalDocumentation (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/ExternalDocumentation;
+	public static final fun copy (Lcom/xemantic/openapi/ExternalDocumentation;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/ExternalDocumentation;
+}
+
+public final class com/xemantic/openapi/Header : com/xemantic/openapi/Referenceable {
+	public static final field Companion Lcom/xemantic/openapi/Header$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getContent ()Ljava/util/Map;
+	public final fun getDeprecated ()Ljava/lang/Boolean;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExample ()Lkotlinx/serialization/json/JsonElement;
+	public final fun getExamples ()Ljava/util/Map;
+	public final fun getExplode ()Ljava/lang/Boolean;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getRequired ()Ljava/lang/Boolean;
+	public final fun getSchema ()Lcom/xemantic/json/schema/Schema;
+	public final fun getStyle ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Header$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/HeaderBuilder {
+	public final fun getContent ()Ljava/util/Map;
+	public final fun getDeprecated ()Ljava/lang/Boolean;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExample ()Lkotlinx/serialization/json/JsonElement;
+	public final fun getExamples ()Ljava/util/Map;
+	public final fun getExplode ()Ljava/lang/Boolean;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getRequired ()Ljava/lang/Boolean;
+	public final fun getSchema ()Lcom/xemantic/json/schema/Schema;
+	public final fun getStyle ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setContent (Ljava/util/Map;)V
+	public final fun setDeprecated (Ljava/lang/Boolean;)V
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExample (Lkotlinx/serialization/json/JsonElement;)V
+	public final fun setExamples (Ljava/util/Map;)V
+	public final fun setExplode (Ljava/lang/Boolean;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setRequired (Ljava/lang/Boolean;)V
+	public final fun setSchema (Lcom/xemantic/json/schema/Schema;)V
+	public final fun setStyle (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/HeaderBuilderKt {
+	public static final fun Header (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Header;
+	public static final fun copy (Lcom/xemantic/openapi/Header;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Header;
+}
+
+public final class com/xemantic/openapi/Info {
+	public static final field Companion Lcom/xemantic/openapi/Info$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getContact ()Lcom/xemantic/openapi/Contact;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getLicense ()Lcom/xemantic/openapi/License;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getTermsOfService ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getVersion ()Ljava/lang/String;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Info$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/InfoBuilder {
+	public final fun getContact ()Lcom/xemantic/openapi/Contact;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getLicense ()Lcom/xemantic/openapi/License;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getTermsOfService ()Ljava/lang/String;
+	public final fun getTitle ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getVersion ()Ljava/lang/String;
+	public final fun setContact (Lcom/xemantic/openapi/Contact;)V
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setLicense (Lcom/xemantic/openapi/License;)V
+	public final fun setSummary (Ljava/lang/String;)V
+	public final fun setTermsOfService (Ljava/lang/String;)V
+	public final fun setTitle (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+	public final fun setVersion (Ljava/lang/String;)V
+}
+
+public final class com/xemantic/openapi/InfoBuilderKt {
+	public static final fun Info (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Info;
+	public static final fun copy (Lcom/xemantic/openapi/Info;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Info;
+}
+
+public final class com/xemantic/openapi/License {
+	public static final field Companion Lcom/xemantic/openapi/License$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getIdentifier ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getUrl ()Ljava/lang/String;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/License$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/LicenseBuilder {
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getIdentifier ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getUrl ()Ljava/lang/String;
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setIdentifier (Ljava/lang/String;)V
+	public final fun setName (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+	public final fun setUrl (Ljava/lang/String;)V
+}
+
+public final class com/xemantic/openapi/LicenseBuilderKt {
+	public static final fun License (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/License;
+	public static final fun copy (Lcom/xemantic/openapi/License;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/License;
+}
+
+public final class com/xemantic/openapi/Link : com/xemantic/openapi/Referenceable {
+	public static final field Companion Lcom/xemantic/openapi/Link$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getOperationId ()Ljava/lang/String;
+	public final fun getOperationRef ()Ljava/lang/String;
+	public final fun getParameters ()Ljava/util/Map;
+	public final fun getRequestBody ()Lkotlinx/serialization/json/JsonElement;
+	public final fun getServer ()Lcom/xemantic/openapi/Server;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Link$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/LinkBuilder {
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getOperationId ()Ljava/lang/String;
+	public final fun getOperationRef ()Ljava/lang/String;
+	public final fun getParameters ()Ljava/util/Map;
+	public final fun getRequestBody ()Lkotlinx/serialization/json/JsonElement;
+	public final fun getServer ()Lcom/xemantic/openapi/Server;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setOperationId (Ljava/lang/String;)V
+	public final fun setOperationRef (Ljava/lang/String;)V
+	public final fun setParameters (Ljava/util/Map;)V
+	public final fun setRequestBody (Lkotlinx/serialization/json/JsonElement;)V
+	public final fun setServer (Lcom/xemantic/openapi/Server;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/LinkBuilderKt {
+	public static final fun Link (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Link;
+	public static final fun copy (Lcom/xemantic/openapi/Link;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Link;
+}
+
+public final class com/xemantic/openapi/MediaType : com/xemantic/openapi/Referenceable {
+	public static final field Companion Lcom/xemantic/openapi/MediaType$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getEncoding ()Ljava/util/Map;
+	public final fun getExample ()Lkotlinx/serialization/json/JsonElement;
+	public final fun getExamples ()Ljava/util/Map;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getItemEncoding ()Lcom/xemantic/openapi/Encoding;
+	public final fun getItemSchema ()Lcom/xemantic/json/schema/Schema;
+	public final fun getPrefixEncoding ()Ljava/util/List;
+	public final fun getSchema ()Lcom/xemantic/json/schema/Schema;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/MediaType$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/MediaTypeBuilder {
+	public final fun getEncoding ()Ljava/util/Map;
+	public final fun getExample ()Lkotlinx/serialization/json/JsonElement;
+	public final fun getExamples ()Ljava/util/Map;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getItemEncoding ()Lcom/xemantic/openapi/Encoding;
+	public final fun getItemSchema ()Lcom/xemantic/json/schema/Schema;
+	public final fun getPrefixEncoding ()Ljava/util/List;
+	public final fun getSchema ()Lcom/xemantic/json/schema/Schema;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setEncoding (Ljava/util/Map;)V
+	public final fun setExample (Lkotlinx/serialization/json/JsonElement;)V
+	public final fun setExamples (Ljava/util/Map;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setItemEncoding (Lcom/xemantic/openapi/Encoding;)V
+	public final fun setItemSchema (Lcom/xemantic/json/schema/Schema;)V
+	public final fun setPrefixEncoding (Ljava/util/List;)V
+	public final fun setSchema (Lcom/xemantic/json/schema/Schema;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/MediaTypeBuilderKt {
+	public static final fun MediaType (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/MediaType;
+	public static final fun copy (Lcom/xemantic/openapi/MediaType;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/MediaType;
+}
+
+public final class com/xemantic/openapi/OAuthFlow {
+	public static final field Companion Lcom/xemantic/openapi/OAuthFlow$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getAuthorizationUrl ()Ljava/lang/String;
+	public final fun getDeviceAuthorizationUrl ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getRefreshUrl ()Ljava/lang/String;
+	public final fun getScopes ()Ljava/util/Map;
+	public final fun getTokenUrl ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/OAuthFlow$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/OAuthFlowBuilder {
+	public final fun getAuthorizationUrl ()Ljava/lang/String;
+	public final fun getDeviceAuthorizationUrl ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getRefreshUrl ()Ljava/lang/String;
+	public final fun getScopes ()Ljava/util/Map;
+	public final fun getTokenUrl ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setAuthorizationUrl (Ljava/lang/String;)V
+	public final fun setDeviceAuthorizationUrl (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setRefreshUrl (Ljava/lang/String;)V
+	public final fun setScopes (Ljava/util/Map;)V
+	public final fun setTokenUrl (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/OAuthFlowBuilderKt {
+	public static final fun OAuthFlow (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/OAuthFlow;
+	public static final fun copy (Lcom/xemantic/openapi/OAuthFlow;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/OAuthFlow;
+}
+
+public final class com/xemantic/openapi/OAuthFlows {
+	public static final field Companion Lcom/xemantic/openapi/OAuthFlows$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getAuthorizationCode ()Lcom/xemantic/openapi/OAuthFlow;
+	public final fun getClientCredentials ()Lcom/xemantic/openapi/OAuthFlow;
+	public final fun getDeviceAuthorization ()Lcom/xemantic/openapi/OAuthFlow;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getImplicit ()Lcom/xemantic/openapi/OAuthFlow;
+	public final fun getPassword ()Lcom/xemantic/openapi/OAuthFlow;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/OAuthFlows$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/OAuthFlowsBuilder {
+	public final fun getAuthorizationCode ()Lcom/xemantic/openapi/OAuthFlow;
+	public final fun getClientCredentials ()Lcom/xemantic/openapi/OAuthFlow;
+	public final fun getDeviceAuthorization ()Lcom/xemantic/openapi/OAuthFlow;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getImplicit ()Lcom/xemantic/openapi/OAuthFlow;
+	public final fun getPassword ()Lcom/xemantic/openapi/OAuthFlow;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setAuthorizationCode (Lcom/xemantic/openapi/OAuthFlow;)V
+	public final fun setClientCredentials (Lcom/xemantic/openapi/OAuthFlow;)V
+	public final fun setDeviceAuthorization (Lcom/xemantic/openapi/OAuthFlow;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setImplicit (Lcom/xemantic/openapi/OAuthFlow;)V
+	public final fun setPassword (Lcom/xemantic/openapi/OAuthFlow;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/OAuthFlowsBuilderKt {
+	public static final fun OAuthFlows (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/OAuthFlows;
+	public static final fun copy (Lcom/xemantic/openapi/OAuthFlows;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/OAuthFlows;
+}
+
+public final class com/xemantic/openapi/OpenApi {
+	public static final field Companion Lcom/xemantic/openapi/OpenApi$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getComponents ()Lcom/xemantic/openapi/Components;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getExternalDocs ()Lcom/xemantic/openapi/ExternalDocumentation;
+	public final fun getInfo ()Lcom/xemantic/openapi/Info;
+	public final fun getJsonSchemaDialect ()Ljava/lang/String;
+	public final fun getOpenapi ()Ljava/lang/String;
+	public final fun getPaths ()Lcom/xemantic/openapi/Paths;
+	public final fun getSecurity ()Ljava/util/List;
+	public final fun getSelf ()Ljava/lang/String;
+	public final fun getServers ()Ljava/util/List;
+	public final fun getTags ()Ljava/util/List;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getWebhooks ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/OpenApi$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/OpenApiBuilder {
+	public final fun getComponents ()Lcom/xemantic/openapi/Components;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getExternalDocs ()Lcom/xemantic/openapi/ExternalDocumentation;
+	public final fun getInfo ()Lcom/xemantic/openapi/Info;
+	public final fun getJsonSchemaDialect ()Ljava/lang/String;
+	public final fun getOpenapi ()Ljava/lang/String;
+	public final fun getPaths ()Lcom/xemantic/openapi/Paths;
+	public final fun getSecurity ()Ljava/util/List;
+	public final fun getSelf ()Ljava/lang/String;
+	public final fun getServers ()Ljava/util/List;
+	public final fun getTags ()Ljava/util/List;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getWebhooks ()Ljava/util/Map;
+	public final fun setComponents (Lcom/xemantic/openapi/Components;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setExternalDocs (Lcom/xemantic/openapi/ExternalDocumentation;)V
+	public final fun setInfo (Lcom/xemantic/openapi/Info;)V
+	public final fun setJsonSchemaDialect (Ljava/lang/String;)V
+	public final fun setOpenapi (Ljava/lang/String;)V
+	public final fun setPaths (Lcom/xemantic/openapi/Paths;)V
+	public final fun setSecurity (Ljava/util/List;)V
+	public final fun setSelf (Ljava/lang/String;)V
+	public final fun setServers (Ljava/util/List;)V
+	public final fun setTags (Ljava/util/List;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+	public final fun setWebhooks (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/OpenApiBuilderKt {
+	public static final fun OpenApi (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/OpenApi;
+	public static final fun copy (Lcom/xemantic/openapi/OpenApi;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/OpenApi;
+}
+
+public final class com/xemantic/openapi/Operation {
+	public static final field Companion Lcom/xemantic/openapi/Operation$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getCallbacks ()Ljava/util/Map;
+	public final fun getDeprecated ()Ljava/lang/Boolean;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getExternalDocs ()Lcom/xemantic/openapi/ExternalDocumentation;
+	public final fun getOperationId ()Ljava/lang/String;
+	public final fun getParameters ()Ljava/util/List;
+	public final fun getRequestBody ()Lcom/xemantic/openapi/Referenceable;
+	public final fun getResponses ()Lcom/xemantic/openapi/Responses;
+	public final fun getSecurity ()Ljava/util/List;
+	public final fun getServers ()Ljava/util/List;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getTags ()Ljava/util/List;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Operation$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/OperationBuilder {
+	public final fun getCallbacks ()Ljava/util/Map;
+	public final fun getDeprecated ()Ljava/lang/Boolean;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getExternalDocs ()Lcom/xemantic/openapi/ExternalDocumentation;
+	public final fun getOperationId ()Ljava/lang/String;
+	public final fun getParameters ()Ljava/util/List;
+	public final fun getRequestBody ()Lcom/xemantic/openapi/Referenceable;
+	public final fun getResponses ()Lcom/xemantic/openapi/Responses;
+	public final fun getSecurity ()Ljava/util/List;
+	public final fun getServers ()Ljava/util/List;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getTags ()Ljava/util/List;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setCallbacks (Ljava/util/Map;)V
+	public final fun setDeprecated (Ljava/lang/Boolean;)V
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setExternalDocs (Lcom/xemantic/openapi/ExternalDocumentation;)V
+	public final fun setOperationId (Ljava/lang/String;)V
+	public final fun setParameters (Ljava/util/List;)V
+	public final fun setRequestBody (Lcom/xemantic/openapi/Referenceable;)V
+	public final fun setResponses (Lcom/xemantic/openapi/Responses;)V
+	public final fun setSecurity (Ljava/util/List;)V
+	public final fun setServers (Ljava/util/List;)V
+	public final fun setSummary (Ljava/lang/String;)V
+	public final fun setTags (Ljava/util/List;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/OperationBuilderKt {
+	public static final fun Operation (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Operation;
+	public static final fun copy (Lcom/xemantic/openapi/Operation;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Operation;
+}
+
+public final class com/xemantic/openapi/Parameter : com/xemantic/openapi/Referenceable {
+	public static final field Companion Lcom/xemantic/openapi/Parameter$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getAllowEmptyValue ()Ljava/lang/Boolean;
+	public final fun getAllowReserved ()Ljava/lang/Boolean;
+	public final fun getContent ()Ljava/util/Map;
+	public final fun getDeprecated ()Ljava/lang/Boolean;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExample ()Lkotlinx/serialization/json/JsonElement;
+	public final fun getExamples ()Ljava/util/Map;
+	public final fun getExplode ()Ljava/lang/Boolean;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getLocation ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getRequired ()Ljava/lang/Boolean;
+	public final fun getSchema ()Lcom/xemantic/json/schema/Schema;
+	public final fun getStyle ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Parameter$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/ParameterBuilder {
+	public final fun getAllowEmptyValue ()Ljava/lang/Boolean;
+	public final fun getAllowReserved ()Ljava/lang/Boolean;
+	public final fun getContent ()Ljava/util/Map;
+	public final fun getDeprecated ()Ljava/lang/Boolean;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExample ()Lkotlinx/serialization/json/JsonElement;
+	public final fun getExamples ()Ljava/util/Map;
+	public final fun getExplode ()Ljava/lang/Boolean;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getLocation ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getRequired ()Ljava/lang/Boolean;
+	public final fun getSchema ()Lcom/xemantic/json/schema/Schema;
+	public final fun getStyle ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setAllowEmptyValue (Ljava/lang/Boolean;)V
+	public final fun setAllowReserved (Ljava/lang/Boolean;)V
+	public final fun setContent (Ljava/util/Map;)V
+	public final fun setDeprecated (Ljava/lang/Boolean;)V
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExample (Lkotlinx/serialization/json/JsonElement;)V
+	public final fun setExamples (Ljava/util/Map;)V
+	public final fun setExplode (Ljava/lang/Boolean;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setLocation (Ljava/lang/String;)V
+	public final fun setName (Ljava/lang/String;)V
+	public final fun setRequired (Ljava/lang/Boolean;)V
+	public final fun setSchema (Lcom/xemantic/json/schema/Schema;)V
+	public final fun setStyle (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/ParameterBuilderKt {
+	public static final fun Parameter (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Parameter;
+	public static final fun copy (Lcom/xemantic/openapi/Parameter;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Parameter;
+}
+
+public final class com/xemantic/openapi/PathItem {
+	public static final field Companion Lcom/xemantic/openapi/PathItem$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getAdditionalOperations ()Ljava/util/Map;
+	public final fun getDelete ()Lcom/xemantic/openapi/Operation;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getGet ()Lcom/xemantic/openapi/Operation;
+	public final fun getHead ()Lcom/xemantic/openapi/Operation;
+	public final fun getOptions ()Lcom/xemantic/openapi/Operation;
+	public final fun getParameters ()Ljava/util/List;
+	public final fun getPatch ()Lcom/xemantic/openapi/Operation;
+	public final fun getPost ()Lcom/xemantic/openapi/Operation;
+	public final fun getPut ()Lcom/xemantic/openapi/Operation;
+	public final fun getQuery ()Lcom/xemantic/openapi/Operation;
+	public final fun getRef ()Ljava/lang/String;
+	public final fun getServers ()Ljava/util/List;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getTrace ()Lcom/xemantic/openapi/Operation;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/PathItem$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/PathItemBuilder {
+	public final fun getAdditionalOperations ()Ljava/util/Map;
+	public final fun getDelete ()Lcom/xemantic/openapi/Operation;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getGet ()Lcom/xemantic/openapi/Operation;
+	public final fun getHead ()Lcom/xemantic/openapi/Operation;
+	public final fun getOptions ()Lcom/xemantic/openapi/Operation;
+	public final fun getParameters ()Ljava/util/List;
+	public final fun getPatch ()Lcom/xemantic/openapi/Operation;
+	public final fun getPost ()Lcom/xemantic/openapi/Operation;
+	public final fun getPut ()Lcom/xemantic/openapi/Operation;
+	public final fun getQuery ()Lcom/xemantic/openapi/Operation;
+	public final fun getRef ()Ljava/lang/String;
+	public final fun getServers ()Ljava/util/List;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getTrace ()Lcom/xemantic/openapi/Operation;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setAdditionalOperations (Ljava/util/Map;)V
+	public final fun setDelete (Lcom/xemantic/openapi/Operation;)V
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setGet (Lcom/xemantic/openapi/Operation;)V
+	public final fun setHead (Lcom/xemantic/openapi/Operation;)V
+	public final fun setOptions (Lcom/xemantic/openapi/Operation;)V
+	public final fun setParameters (Ljava/util/List;)V
+	public final fun setPatch (Lcom/xemantic/openapi/Operation;)V
+	public final fun setPost (Lcom/xemantic/openapi/Operation;)V
+	public final fun setPut (Lcom/xemantic/openapi/Operation;)V
+	public final fun setQuery (Lcom/xemantic/openapi/Operation;)V
+	public final fun setRef (Ljava/lang/String;)V
+	public final fun setServers (Ljava/util/List;)V
+	public final fun setSummary (Ljava/lang/String;)V
+	public final fun setTrace (Lcom/xemantic/openapi/Operation;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/PathItemBuilderKt {
+	public static final fun PathItem (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/PathItem;
+	public static final fun copy (Lcom/xemantic/openapi/PathItem;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/PathItem;
+}
+
+public final class com/xemantic/openapi/Paths {
+	public static final field Companion Lcom/xemantic/openapi/Paths$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getPathItems ()Ljava/util/Map;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Paths$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/PathsBuilder {
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getPathItems ()Ljava/util/Map;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setPathItems (Ljava/util/Map;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/PathsBuilderKt {
+	public static final fun Paths (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Paths;
+	public static final fun copy (Lcom/xemantic/openapi/Paths;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Paths;
+}
+
+public final class com/xemantic/openapi/PathsKt {
+	public static final fun getOperations (Lcom/xemantic/openapi/PathItem;)Ljava/util/Map;
+}
+
+public final class com/xemantic/openapi/Reference : com/xemantic/openapi/Referenceable {
+	public static final field Companion Lcom/xemantic/openapi/Reference$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getRef ()Ljava/lang/String;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Reference$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/ReferenceBuilder {
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getRef ()Ljava/lang/String;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setRef (Ljava/lang/String;)V
+	public final fun setSummary (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/ReferenceBuilderKt {
+	public static final fun Reference (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Reference;
+	public static final fun copy (Lcom/xemantic/openapi/Reference;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Reference;
+}
+
+public abstract interface class com/xemantic/openapi/Referenceable {
+}
+
+public final class com/xemantic/openapi/RequestBody : com/xemantic/openapi/Referenceable {
+	public static final field Companion Lcom/xemantic/openapi/RequestBody$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getContent ()Ljava/util/Map;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getRequired ()Ljava/lang/Boolean;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/RequestBody$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/RequestBodyBuilder {
+	public final fun getContent ()Ljava/util/Map;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getRequired ()Ljava/lang/Boolean;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setContent (Ljava/util/Map;)V
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setRequired (Ljava/lang/Boolean;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/RequestBodyBuilderKt {
+	public static final fun RequestBody (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/RequestBody;
+	public static final fun copy (Lcom/xemantic/openapi/RequestBody;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/RequestBody;
+}
+
+public final class com/xemantic/openapi/Response : com/xemantic/openapi/Referenceable {
+	public static final field Companion Lcom/xemantic/openapi/Response$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getContent ()Ljava/util/Map;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getHeaders ()Ljava/util/Map;
+	public final fun getLinks ()Ljava/util/Map;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Response$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/ResponseBuilder {
+	public final fun getContent ()Ljava/util/Map;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getHeaders ()Ljava/util/Map;
+	public final fun getLinks ()Ljava/util/Map;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setContent (Ljava/util/Map;)V
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setHeaders (Ljava/util/Map;)V
+	public final fun setLinks (Ljava/util/Map;)V
+	public final fun setSummary (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/ResponseBuilderKt {
+	public static final fun Response (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Response;
+	public static final fun copy (Lcom/xemantic/openapi/Response;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Response;
+}
+
+public final class com/xemantic/openapi/Responses {
+	public static final field Companion Lcom/xemantic/openapi/Responses$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getDefault ()Lcom/xemantic/openapi/Referenceable;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getStatusCodes ()Ljava/util/Map;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Responses$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/ResponsesBuilder {
+	public final fun getDefault ()Lcom/xemantic/openapi/Referenceable;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getStatusCodes ()Ljava/util/Map;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setDefault (Lcom/xemantic/openapi/Referenceable;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setStatusCodes (Ljava/util/Map;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/ResponsesBuilderKt {
+	public static final fun Responses (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Responses;
+	public static final fun copy (Lcom/xemantic/openapi/Responses;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Responses;
+}
+
+public final class com/xemantic/openapi/SchemaKeywordsKt {
+	public static final fun getDiscriminator (Lcom/xemantic/json/schema/JsonSchema;)Lcom/xemantic/openapi/Discriminator;
+	public static final fun getDiscriminator (Lcom/xemantic/json/schema/JsonSchemaBuilder;)Lcom/xemantic/openapi/Discriminator;
+	public static final fun getDiscriminatorKeyword ()Lcom/xemantic/json/schema/SchemaKeyword;
+	public static final fun getExample (Lcom/xemantic/json/schema/JsonSchema;)Lkotlinx/serialization/json/JsonElement;
+	public static final fun getExample (Lcom/xemantic/json/schema/JsonSchemaBuilder;)Lkotlinx/serialization/json/JsonElement;
+	public static final fun getExampleKeyword ()Lcom/xemantic/json/schema/SchemaKeyword;
+	public static final fun getExternalDocs (Lcom/xemantic/json/schema/JsonSchema;)Lcom/xemantic/openapi/ExternalDocumentation;
+	public static final fun getExternalDocs (Lcom/xemantic/json/schema/JsonSchemaBuilder;)Lcom/xemantic/openapi/ExternalDocumentation;
+	public static final fun getExternalDocsKeyword ()Lcom/xemantic/json/schema/SchemaKeyword;
+	public static final fun getNullable (Lcom/xemantic/json/schema/JsonSchema;)Ljava/lang/Boolean;
+	public static final fun getNullable (Lcom/xemantic/json/schema/JsonSchemaBuilder;)Ljava/lang/Boolean;
+	public static final fun getNullableKeyword ()Lcom/xemantic/json/schema/SchemaKeyword;
+	public static final fun getOpenApiVocabulary ()Ljava/util/List;
+	public static final fun getXml (Lcom/xemantic/json/schema/JsonSchema;)Lcom/xemantic/openapi/Xml;
+	public static final fun getXml (Lcom/xemantic/json/schema/JsonSchemaBuilder;)Lcom/xemantic/openapi/Xml;
+	public static final fun getXmlKeyword ()Lcom/xemantic/json/schema/SchemaKeyword;
+	public static final fun setDiscriminator (Lcom/xemantic/json/schema/JsonSchemaBuilder;Lcom/xemantic/openapi/Discriminator;)V
+	public static final fun setExample (Lcom/xemantic/json/schema/JsonSchemaBuilder;Lkotlinx/serialization/json/JsonElement;)V
+	public static final fun setExternalDocs (Lcom/xemantic/json/schema/JsonSchemaBuilder;Lcom/xemantic/openapi/ExternalDocumentation;)V
+	public static final fun setNullable (Lcom/xemantic/json/schema/JsonSchemaBuilder;Ljava/lang/Boolean;)V
+	public static final fun setXml (Lcom/xemantic/json/schema/JsonSchemaBuilder;Lcom/xemantic/openapi/Xml;)V
+}
+
+public final class com/xemantic/openapi/SecurityScheme : com/xemantic/openapi/Referenceable {
+	public static final field Companion Lcom/xemantic/openapi/SecurityScheme$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getBearerFormat ()Ljava/lang/String;
+	public final fun getDeprecated ()Ljava/lang/Boolean;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getFlows ()Lcom/xemantic/openapi/OAuthFlows;
+	public final fun getLocation ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getOauth2MetadataUrl ()Ljava/lang/String;
+	public final fun getOpenIdConnectUrl ()Ljava/lang/String;
+	public final fun getScheme ()Ljava/lang/String;
+	public final fun getType ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/SecurityScheme$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/SecuritySchemeBuilder {
+	public final fun getBearerFormat ()Ljava/lang/String;
+	public final fun getDeprecated ()Ljava/lang/Boolean;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getFlows ()Lcom/xemantic/openapi/OAuthFlows;
+	public final fun getLocation ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getOauth2MetadataUrl ()Ljava/lang/String;
+	public final fun getOpenIdConnectUrl ()Ljava/lang/String;
+	public final fun getScheme ()Ljava/lang/String;
+	public final fun getType ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setBearerFormat (Ljava/lang/String;)V
+	public final fun setDeprecated (Ljava/lang/Boolean;)V
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setFlows (Lcom/xemantic/openapi/OAuthFlows;)V
+	public final fun setLocation (Ljava/lang/String;)V
+	public final fun setName (Ljava/lang/String;)V
+	public final fun setOauth2MetadataUrl (Ljava/lang/String;)V
+	public final fun setOpenIdConnectUrl (Ljava/lang/String;)V
+	public final fun setScheme (Ljava/lang/String;)V
+	public final fun setType (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/SecuritySchemeBuilderKt {
+	public static final fun SecurityScheme (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/SecurityScheme;
+	public static final fun copy (Lcom/xemantic/openapi/SecurityScheme;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/SecurityScheme;
+}
+
+public final class com/xemantic/openapi/Server {
+	public static final field Companion Lcom/xemantic/openapi/Server$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getUrl ()Ljava/lang/String;
+	public final fun getVariables ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Server$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/ServerBuilder {
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getUrl ()Ljava/lang/String;
+	public final fun getVariables ()Ljava/util/Map;
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setName (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+	public final fun setUrl (Ljava/lang/String;)V
+	public final fun setVariables (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/ServerBuilderKt {
+	public static final fun Server (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Server;
+	public static final fun copy (Lcom/xemantic/openapi/Server;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Server;
+}
+
+public final class com/xemantic/openapi/ServerVariable {
+	public static final field Companion Lcom/xemantic/openapi/ServerVariable$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getDefault ()Ljava/lang/String;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getEnum ()Ljava/util/List;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/ServerVariable$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/ServerVariableBuilder {
+	public final fun getDefault ()Ljava/lang/String;
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getEnum ()Ljava/util/List;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setDefault (Ljava/lang/String;)V
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setEnum (Ljava/util/List;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/ServerVariableBuilderKt {
+	public static final fun ServerVariable (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/ServerVariable;
+	public static final fun copy (Lcom/xemantic/openapi/ServerVariable;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/ServerVariable;
+}
+
+public final class com/xemantic/openapi/Tag {
+	public static final field Companion Lcom/xemantic/openapi/Tag$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getExternalDocs ()Lcom/xemantic/openapi/ExternalDocumentation;
+	public final fun getKind ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getParent ()Ljava/lang/String;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Tag$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/TagBuilder {
+	public final fun getDescription ()Ljava/lang/String;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getExternalDocs ()Lcom/xemantic/openapi/ExternalDocumentation;
+	public final fun getKind ()Ljava/lang/String;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getParent ()Ljava/lang/String;
+	public final fun getSummary ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun setDescription (Ljava/lang/String;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setExternalDocs (Lcom/xemantic/openapi/ExternalDocumentation;)V
+	public final fun setKind (Ljava/lang/String;)V
+	public final fun setName (Ljava/lang/String;)V
+	public final fun setParent (Ljava/lang/String;)V
+	public final fun setSummary (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+}
+
+public final class com/xemantic/openapi/TagBuilderKt {
+	public static final fun Tag (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Tag;
+	public static final fun copy (Lcom/xemantic/openapi/Tag;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Tag;
+}
+
+public final class com/xemantic/openapi/Xml {
+	public static final field Companion Lcom/xemantic/openapi/Xml$Companion;
+	public final fun equals (Ljava/lang/Object;)Z
+	public final fun getAttribute ()Ljava/lang/Boolean;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getNamespace ()Ljava/lang/String;
+	public final fun getNodeType ()Ljava/lang/String;
+	public final fun getPrefix ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getWrapped ()Ljava/lang/Boolean;
+	public final fun hashCode ()I
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/Xml$Companion {
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/XmlBuilder {
+	public final fun getAttribute ()Ljava/lang/Boolean;
+	public final fun getExtensions ()Ljava/util/Map;
+	public final fun getName ()Ljava/lang/String;
+	public final fun getNamespace ()Ljava/lang/String;
+	public final fun getNodeType ()Ljava/lang/String;
+	public final fun getPrefix ()Ljava/lang/String;
+	public final fun getUnknownProperties ()Ljava/util/Map;
+	public final fun getWrapped ()Ljava/lang/Boolean;
+	public final fun setAttribute (Ljava/lang/Boolean;)V
+	public final fun setExtensions (Ljava/util/Map;)V
+	public final fun setName (Ljava/lang/String;)V
+	public final fun setNamespace (Ljava/lang/String;)V
+	public final fun setNodeType (Ljava/lang/String;)V
+	public final fun setPrefix (Ljava/lang/String;)V
+	public final fun setUnknownProperties (Ljava/util/Map;)V
+	public final fun setWrapped (Ljava/lang/Boolean;)V
+}
+
+public final class com/xemantic/openapi/XmlBuilderKt {
+	public static final fun Xml (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Xml;
+	public static final fun copy (Lcom/xemantic/openapi/Xml;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Xml;
+}
+
