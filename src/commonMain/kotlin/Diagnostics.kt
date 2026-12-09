@@ -156,6 +156,10 @@ private class DiagnosticsCollector(private val diagnostics: MutableList<SchemaDi
 
     private fun parameter(parameter: Parameter, pointer: String) {
         report(parameter.unknownProperties, ParameterSerializer.codec, pointer)
+        if (parameter.location is ParameterLocation.Unknown) {
+            unknownValue(pointer, "in", "Unknown parameter location '${parameter.location}'")
+        }
+        style(parameter.style, pointer)
         parameter.schema?.let { schema(it, "$pointer/schema") }
         examples(parameter.examples, "$pointer/examples")
         content(parameter.content, "$pointer/content")
@@ -163,6 +167,7 @@ private class DiagnosticsCollector(private val diagnostics: MutableList<SchemaDi
 
     private fun header(header: Header, pointer: String) {
         report(header.unknownProperties, HeaderSerializer.codec, pointer)
+        style(header.style, pointer)
         header.schema?.let { schema(it, "$pointer/schema") }
         examples(header.examples, "$pointer/examples")
         content(header.content, "$pointer/content")
@@ -187,6 +192,7 @@ private class DiagnosticsCollector(private val diagnostics: MutableList<SchemaDi
 
     private fun encoding(encoding: Encoding, pointer: String) {
         report(encoding.unknownProperties, EncodingSerializer.codec, pointer)
+        style(encoding.style, pointer)
         encoding.headers.forEachEntry("$pointer/headers") { it, at -> referenceable(it, at, ::header) }
         encodings(encoding.encoding, encoding.prefixEncoding, encoding.itemEncoding, pointer)
     }
@@ -217,6 +223,13 @@ private class DiagnosticsCollector(private val diagnostics: MutableList<SchemaDi
 
     private fun securityScheme(scheme: SecurityScheme, pointer: String) {
         report(scheme.unknownProperties, SecuritySchemeSerializer.codec, pointer)
+        if (scheme.type is SecuritySchemeType.Unknown) {
+            unknownValue(pointer, "type", "Unknown security scheme type '${scheme.type}'")
+        }
+        // an API key is never in the path, or the whole query string, but only an unknown name is reported
+        if (scheme.location is ParameterLocation.Unknown) {
+            unknownValue(pointer, "in", "Unknown API key location '${scheme.location}'")
+        }
         scheme.flows?.let { flows ->
             report(flows.unknownProperties, OAuthFlowsSerializer.codec, "$pointer/flows")
             listOf(
@@ -250,6 +263,19 @@ private class DiagnosticsCollector(private val diagnostics: MutableList<SchemaDi
 
     private fun report(unknownProperties: Map<String, JsonElement>?, codec: ObjectCodec<*, *>, pointer: String) {
         diagnostics += unknownPropertyDiagnostics(unknownProperties, codec, pointer)
+    }
+
+    private fun style(style: ParameterStyle?, pointer: String) {
+        if (style is ParameterStyle.Unknown) unknownValue(pointer, "style", "Unknown style '$style'")
+    }
+
+    private fun unknownValue(pointer: String, field: String, message: String) {
+        diagnostics += SchemaDiagnostic {
+            this.pointer = "$pointer/$field"
+            keyword = field
+            kind = SchemaDiagnosticKind.UNKNOWN_VALUE
+            this.message = message
+        }
     }
 
     private fun reportPatterned(

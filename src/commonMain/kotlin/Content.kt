@@ -28,20 +28,19 @@ import kotlinx.serialization.json.JsonElement
  * A parameter is described either by a [schema], with its [style] of serialization,
  * or by a [content] of a single media type.
  *
- * @property location the `in` field: where the parameter is, one of `query`, `header`, `path`, `cookie`,
- *   or the OpenAPI 3.2 `querystring`.
+ * @property location the `in` field: where the parameter is.
  * @property example the example value, superseded by [examples] since OpenAPI 3.1.
  */
 @Serializable(with = ParameterSerializer::class)
 @DataApi
 public class Parameter(
     public val name: String,
-    public val location: String,
+    public val location: ParameterLocation,
     public val description: String? = null,
     public val required: Boolean? = null,
     public val deprecated: Boolean? = null,
     public val allowEmptyValue: Boolean? = null,
-    public val style: String? = null,
+    public val style: ParameterStyle? = null,
     public val explode: Boolean? = null,
     public val allowReserved: Boolean? = null,
     public val schema: Schema? = null,
@@ -62,7 +61,7 @@ public class Header(
     public val description: String? = null,
     public val required: Boolean? = null,
     public val deprecated: Boolean? = null,
-    public val style: String? = null,
+    public val style: ParameterStyle? = null,
     public val explode: Boolean? = null,
     public val schema: Schema? = null,
     public val example: JsonElement? = null,
@@ -121,7 +120,7 @@ public class MediaType(
 public class Encoding(
     public val contentType: String? = null,
     public val headers: Map<String, Referenceable<Header>>? = null,
-    public val style: String? = null,
+    public val style: ParameterStyle? = null,
     public val explode: Boolean? = null,
     public val allowReserved: Boolean? = null,
     public val encoding: Map<String, Encoding>? = null,
