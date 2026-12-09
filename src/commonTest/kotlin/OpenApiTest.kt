@@ -390,7 +390,7 @@ class OpenApiTest {
                             parameters = listOf(
                                 Parameter {
                                     name = "limit"
-                                    location = "query"
+                                    location = ParameterLocation.Query
                                     schema = JsonSchema { type(JsonType.Integer) }
                                 }
                             )

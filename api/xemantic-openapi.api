@@ -23,6 +23,7 @@ public final class com/xemantic/openapi/CallbackBuilder {
 
 public final class com/xemantic/openapi/CallbackBuilderKt {
 	public static final fun Callback (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Callback;
+	public static synthetic fun Callback$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/Callback;
 	public static final fun copy (Lcom/xemantic/openapi/Callback;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Callback;
 }
 
@@ -81,6 +82,7 @@ public final class com/xemantic/openapi/ComponentsBuilder {
 
 public final class com/xemantic/openapi/ComponentsBuilderKt {
 	public static final fun Components (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Components;
+	public static synthetic fun Components$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/Components;
 	public static final fun copy (Lcom/xemantic/openapi/Components;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Components;
 }
 
@@ -115,6 +117,7 @@ public final class com/xemantic/openapi/ContactBuilder {
 
 public final class com/xemantic/openapi/ContactBuilderKt {
 	public static final fun Contact (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Contact;
+	public static synthetic fun Contact$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/Contact;
 	public static final fun copy (Lcom/xemantic/openapi/Contact;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Contact;
 }
 
@@ -167,7 +170,7 @@ public final class com/xemantic/openapi/Encoding {
 	public final fun getHeaders ()Ljava/util/Map;
 	public final fun getItemEncoding ()Lcom/xemantic/openapi/Encoding;
 	public final fun getPrefixEncoding ()Ljava/util/List;
-	public final fun getStyle ()Ljava/lang/String;
+	public final fun getStyle ()Lcom/xemantic/openapi/ParameterStyle;
 	public final fun getUnknownProperties ()Ljava/util/Map;
 	public final fun hashCode ()I
 	public final fun toString ()Ljava/lang/String;
@@ -186,7 +189,7 @@ public final class com/xemantic/openapi/EncodingBuilder {
 	public final fun getHeaders ()Ljava/util/Map;
 	public final fun getItemEncoding ()Lcom/xemantic/openapi/Encoding;
 	public final fun getPrefixEncoding ()Ljava/util/List;
-	public final fun getStyle ()Ljava/lang/String;
+	public final fun getStyle ()Lcom/xemantic/openapi/ParameterStyle;
 	public final fun getUnknownProperties ()Ljava/util/Map;
 	public final fun setAllowReserved (Ljava/lang/Boolean;)V
 	public final fun setContentType (Ljava/lang/String;)V
@@ -196,12 +199,13 @@ public final class com/xemantic/openapi/EncodingBuilder {
 	public final fun setHeaders (Ljava/util/Map;)V
 	public final fun setItemEncoding (Lcom/xemantic/openapi/Encoding;)V
 	public final fun setPrefixEncoding (Ljava/util/List;)V
-	public final fun setStyle (Ljava/lang/String;)V
+	public final fun setStyle (Lcom/xemantic/openapi/ParameterStyle;)V
 	public final fun setUnknownProperties (Ljava/util/Map;)V
 }
 
 public final class com/xemantic/openapi/EncodingBuilderKt {
 	public static final fun Encoding (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Encoding;
+	public static synthetic fun Encoding$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/Encoding;
 	public static final fun copy (Lcom/xemantic/openapi/Encoding;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Encoding;
 }
 
@@ -245,6 +249,7 @@ public final class com/xemantic/openapi/ExampleBuilder {
 
 public final class com/xemantic/openapi/ExampleBuilderKt {
 	public static final fun Example (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Example;
+	public static synthetic fun Example$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/Example;
 	public static final fun copy (Lcom/xemantic/openapi/Example;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Example;
 }
 
@@ -291,7 +296,7 @@ public final class com/xemantic/openapi/Header : com/xemantic/openapi/Referencea
 	public final fun getExtensions ()Ljava/util/Map;
 	public final fun getRequired ()Ljava/lang/Boolean;
 	public final fun getSchema ()Lcom/xemantic/json/schema/Schema;
-	public final fun getStyle ()Ljava/lang/String;
+	public final fun getStyle ()Lcom/xemantic/openapi/ParameterStyle;
 	public final fun getUnknownProperties ()Ljava/util/Map;
 	public final fun hashCode ()I
 	public final fun toString ()Ljava/lang/String;
@@ -311,7 +316,7 @@ public final class com/xemantic/openapi/HeaderBuilder {
 	public final fun getExtensions ()Ljava/util/Map;
 	public final fun getRequired ()Ljava/lang/Boolean;
 	public final fun getSchema ()Lcom/xemantic/json/schema/Schema;
-	public final fun getStyle ()Ljava/lang/String;
+	public final fun getStyle ()Lcom/xemantic/openapi/ParameterStyle;
 	public final fun getUnknownProperties ()Ljava/util/Map;
 	public final fun setContent (Ljava/util/Map;)V
 	public final fun setDeprecated (Ljava/lang/Boolean;)V
@@ -322,12 +327,13 @@ public final class com/xemantic/openapi/HeaderBuilder {
 	public final fun setExtensions (Ljava/util/Map;)V
 	public final fun setRequired (Ljava/lang/Boolean;)V
 	public final fun setSchema (Lcom/xemantic/json/schema/Schema;)V
-	public final fun setStyle (Ljava/lang/String;)V
+	public final fun setStyle (Lcom/xemantic/openapi/ParameterStyle;)V
 	public final fun setUnknownProperties (Ljava/util/Map;)V
 }
 
 public final class com/xemantic/openapi/HeaderBuilderKt {
 	public static final fun Header (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Header;
+	public static synthetic fun Header$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/Header;
 	public static final fun copy (Lcom/xemantic/openapi/Header;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Header;
 }
 
@@ -451,6 +457,7 @@ public final class com/xemantic/openapi/LinkBuilder {
 
 public final class com/xemantic/openapi/LinkBuilderKt {
 	public static final fun Link (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Link;
+	public static synthetic fun Link$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/Link;
 	public static final fun copy (Lcom/xemantic/openapi/Link;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Link;
 }
 
@@ -497,6 +504,7 @@ public final class com/xemantic/openapi/MediaTypeBuilder {
 
 public final class com/xemantic/openapi/MediaTypeBuilderKt {
 	public static final fun MediaType (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/MediaType;
+	public static synthetic fun MediaType$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/MediaType;
 	public static final fun copy (Lcom/xemantic/openapi/MediaType;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/MediaType;
 }
 
@@ -537,6 +545,7 @@ public final class com/xemantic/openapi/OAuthFlowBuilder {
 
 public final class com/xemantic/openapi/OAuthFlowBuilderKt {
 	public static final fun OAuthFlow (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/OAuthFlow;
+	public static synthetic fun OAuthFlow$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/OAuthFlow;
 	public static final fun copy (Lcom/xemantic/openapi/OAuthFlow;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/OAuthFlow;
 }
 
@@ -577,6 +586,7 @@ public final class com/xemantic/openapi/OAuthFlowsBuilder {
 
 public final class com/xemantic/openapi/OAuthFlowsBuilderKt {
 	public static final fun OAuthFlows (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/OAuthFlows;
+	public static synthetic fun OAuthFlows$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/OAuthFlows;
 	public static final fun copy (Lcom/xemantic/openapi/OAuthFlows;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/OAuthFlows;
 }
 
@@ -696,6 +706,7 @@ public final class com/xemantic/openapi/OperationBuilder {
 
 public final class com/xemantic/openapi/OperationBuilderKt {
 	public static final fun Operation (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Operation;
+	public static synthetic fun Operation$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/Operation;
 	public static final fun copy (Lcom/xemantic/openapi/Operation;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Operation;
 }
 
@@ -711,11 +722,11 @@ public final class com/xemantic/openapi/Parameter : com/xemantic/openapi/Referen
 	public final fun getExamples ()Ljava/util/Map;
 	public final fun getExplode ()Ljava/lang/Boolean;
 	public final fun getExtensions ()Ljava/util/Map;
-	public final fun getLocation ()Ljava/lang/String;
+	public final fun getLocation ()Lcom/xemantic/openapi/ParameterLocation;
 	public final fun getName ()Ljava/lang/String;
 	public final fun getRequired ()Ljava/lang/Boolean;
 	public final fun getSchema ()Lcom/xemantic/json/schema/Schema;
-	public final fun getStyle ()Ljava/lang/String;
+	public final fun getStyle ()Lcom/xemantic/openapi/ParameterStyle;
 	public final fun getUnknownProperties ()Ljava/util/Map;
 	public final fun hashCode ()I
 	public final fun toString ()Ljava/lang/String;
@@ -735,11 +746,11 @@ public final class com/xemantic/openapi/ParameterBuilder {
 	public final fun getExamples ()Ljava/util/Map;
 	public final fun getExplode ()Ljava/lang/Boolean;
 	public final fun getExtensions ()Ljava/util/Map;
-	public final fun getLocation ()Ljava/lang/String;
+	public final fun getLocation ()Lcom/xemantic/openapi/ParameterLocation;
 	public final fun getName ()Ljava/lang/String;
 	public final fun getRequired ()Ljava/lang/Boolean;
 	public final fun getSchema ()Lcom/xemantic/json/schema/Schema;
-	public final fun getStyle ()Ljava/lang/String;
+	public final fun getStyle ()Lcom/xemantic/openapi/ParameterStyle;
 	public final fun getUnknownProperties ()Ljava/util/Map;
 	public final fun setAllowEmptyValue (Ljava/lang/Boolean;)V
 	public final fun setAllowReserved (Ljava/lang/Boolean;)V
@@ -750,17 +761,129 @@ public final class com/xemantic/openapi/ParameterBuilder {
 	public final fun setExamples (Ljava/util/Map;)V
 	public final fun setExplode (Ljava/lang/Boolean;)V
 	public final fun setExtensions (Ljava/util/Map;)V
-	public final fun setLocation (Ljava/lang/String;)V
+	public final fun setLocation (Lcom/xemantic/openapi/ParameterLocation;)V
 	public final fun setName (Ljava/lang/String;)V
 	public final fun setRequired (Ljava/lang/Boolean;)V
 	public final fun setSchema (Lcom/xemantic/json/schema/Schema;)V
-	public final fun setStyle (Ljava/lang/String;)V
+	public final fun setStyle (Lcom/xemantic/openapi/ParameterStyle;)V
 	public final fun setUnknownProperties (Ljava/util/Map;)V
 }
 
 public final class com/xemantic/openapi/ParameterBuilderKt {
 	public static final fun Parameter (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Parameter;
 	public static final fun copy (Lcom/xemantic/openapi/Parameter;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Parameter;
+}
+
+public abstract class com/xemantic/openapi/ParameterLocation {
+	public static final field Companion Lcom/xemantic/openapi/ParameterLocation$Companion;
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getName ()Ljava/lang/String;
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/ParameterLocation$Companion {
+	public final fun of (Ljava/lang/String;)Lcom/xemantic/openapi/ParameterLocation;
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/ParameterLocation$Cookie : com/xemantic/openapi/ParameterLocation {
+	public static final field INSTANCE Lcom/xemantic/openapi/ParameterLocation$Cookie;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/ParameterLocation$Header : com/xemantic/openapi/ParameterLocation {
+	public static final field INSTANCE Lcom/xemantic/openapi/ParameterLocation$Header;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/ParameterLocation$Path : com/xemantic/openapi/ParameterLocation {
+	public static final field INSTANCE Lcom/xemantic/openapi/ParameterLocation$Path;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/ParameterLocation$Query : com/xemantic/openapi/ParameterLocation {
+	public static final field INSTANCE Lcom/xemantic/openapi/ParameterLocation$Query;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/ParameterLocation$Querystring : com/xemantic/openapi/ParameterLocation {
+	public static final field INSTANCE Lcom/xemantic/openapi/ParameterLocation$Querystring;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/ParameterLocation$Unknown : com/xemantic/openapi/ParameterLocation {
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public abstract class com/xemantic/openapi/ParameterStyle {
+	public static final field Companion Lcom/xemantic/openapi/ParameterStyle$Companion;
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getName ()Ljava/lang/String;
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/ParameterStyle$Companion {
+	public final fun of (Ljava/lang/String;)Lcom/xemantic/openapi/ParameterStyle;
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/ParameterStyle$Cookie : com/xemantic/openapi/ParameterStyle {
+	public static final field INSTANCE Lcom/xemantic/openapi/ParameterStyle$Cookie;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/ParameterStyle$DeepObject : com/xemantic/openapi/ParameterStyle {
+	public static final field INSTANCE Lcom/xemantic/openapi/ParameterStyle$DeepObject;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/ParameterStyle$Form : com/xemantic/openapi/ParameterStyle {
+	public static final field INSTANCE Lcom/xemantic/openapi/ParameterStyle$Form;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/ParameterStyle$Label : com/xemantic/openapi/ParameterStyle {
+	public static final field INSTANCE Lcom/xemantic/openapi/ParameterStyle$Label;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/ParameterStyle$Matrix : com/xemantic/openapi/ParameterStyle {
+	public static final field INSTANCE Lcom/xemantic/openapi/ParameterStyle$Matrix;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/ParameterStyle$PipeDelimited : com/xemantic/openapi/ParameterStyle {
+	public static final field INSTANCE Lcom/xemantic/openapi/ParameterStyle$PipeDelimited;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/ParameterStyle$Simple : com/xemantic/openapi/ParameterStyle {
+	public static final field INSTANCE Lcom/xemantic/openapi/ParameterStyle$Simple;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/ParameterStyle$SpaceDelimited : com/xemantic/openapi/ParameterStyle {
+	public static final field INSTANCE Lcom/xemantic/openapi/ParameterStyle$SpaceDelimited;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/ParameterStyle$Unknown : com/xemantic/openapi/ParameterStyle {
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
 }
 
 public final class com/xemantic/openapi/PathItem {
@@ -830,6 +953,7 @@ public final class com/xemantic/openapi/PathItemBuilder {
 
 public final class com/xemantic/openapi/PathItemBuilderKt {
 	public static final fun PathItem (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/PathItem;
+	public static synthetic fun PathItem$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/PathItem;
 	public static final fun copy (Lcom/xemantic/openapi/PathItem;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/PathItem;
 }
 
@@ -858,6 +982,7 @@ public final class com/xemantic/openapi/PathsBuilder {
 
 public final class com/xemantic/openapi/PathsBuilderKt {
 	public static final fun Paths (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Paths;
+	public static synthetic fun Paths$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/Paths;
 	public static final fun copy (Lcom/xemantic/openapi/Paths;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Paths;
 }
 
@@ -933,6 +1058,7 @@ public final class com/xemantic/openapi/RequestBodyBuilder {
 
 public final class com/xemantic/openapi/RequestBodyBuilderKt {
 	public static final fun RequestBody (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/RequestBody;
+	public static synthetic fun RequestBody$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/RequestBody;
 	public static final fun copy (Lcom/xemantic/openapi/RequestBody;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/RequestBody;
 }
 
@@ -973,6 +1099,7 @@ public final class com/xemantic/openapi/ResponseBuilder {
 
 public final class com/xemantic/openapi/ResponseBuilderKt {
 	public static final fun Response (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Response;
+	public static synthetic fun Response$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/Response;
 	public static final fun copy (Lcom/xemantic/openapi/Response;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Response;
 }
 
@@ -1004,6 +1131,7 @@ public final class com/xemantic/openapi/ResponsesBuilder {
 
 public final class com/xemantic/openapi/ResponsesBuilderKt {
 	public static final fun Responses (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Responses;
+	public static synthetic fun Responses$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/Responses;
 	public static final fun copy (Lcom/xemantic/openapi/Responses;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Responses;
 }
 
@@ -1039,12 +1167,12 @@ public final class com/xemantic/openapi/SecurityScheme : com/xemantic/openapi/Re
 	public final fun getDescription ()Ljava/lang/String;
 	public final fun getExtensions ()Ljava/util/Map;
 	public final fun getFlows ()Lcom/xemantic/openapi/OAuthFlows;
-	public final fun getLocation ()Ljava/lang/String;
+	public final fun getLocation ()Lcom/xemantic/openapi/ParameterLocation;
 	public final fun getName ()Ljava/lang/String;
 	public final fun getOauth2MetadataUrl ()Ljava/lang/String;
 	public final fun getOpenIdConnectUrl ()Ljava/lang/String;
 	public final fun getScheme ()Ljava/lang/String;
-	public final fun getType ()Ljava/lang/String;
+	public final fun getType ()Lcom/xemantic/openapi/SecuritySchemeType;
 	public final fun getUnknownProperties ()Ljava/util/Map;
 	public final fun hashCode ()I
 	public final fun toString ()Ljava/lang/String;
@@ -1060,30 +1188,77 @@ public final class com/xemantic/openapi/SecuritySchemeBuilder {
 	public final fun getDescription ()Ljava/lang/String;
 	public final fun getExtensions ()Ljava/util/Map;
 	public final fun getFlows ()Lcom/xemantic/openapi/OAuthFlows;
-	public final fun getLocation ()Ljava/lang/String;
+	public final fun getLocation ()Lcom/xemantic/openapi/ParameterLocation;
 	public final fun getName ()Ljava/lang/String;
 	public final fun getOauth2MetadataUrl ()Ljava/lang/String;
 	public final fun getOpenIdConnectUrl ()Ljava/lang/String;
 	public final fun getScheme ()Ljava/lang/String;
-	public final fun getType ()Ljava/lang/String;
+	public final fun getType ()Lcom/xemantic/openapi/SecuritySchemeType;
 	public final fun getUnknownProperties ()Ljava/util/Map;
 	public final fun setBearerFormat (Ljava/lang/String;)V
 	public final fun setDeprecated (Ljava/lang/Boolean;)V
 	public final fun setDescription (Ljava/lang/String;)V
 	public final fun setExtensions (Ljava/util/Map;)V
 	public final fun setFlows (Lcom/xemantic/openapi/OAuthFlows;)V
-	public final fun setLocation (Ljava/lang/String;)V
+	public final fun setLocation (Lcom/xemantic/openapi/ParameterLocation;)V
 	public final fun setName (Ljava/lang/String;)V
 	public final fun setOauth2MetadataUrl (Ljava/lang/String;)V
 	public final fun setOpenIdConnectUrl (Ljava/lang/String;)V
 	public final fun setScheme (Ljava/lang/String;)V
-	public final fun setType (Ljava/lang/String;)V
+	public final fun setType (Lcom/xemantic/openapi/SecuritySchemeType;)V
 	public final fun setUnknownProperties (Ljava/util/Map;)V
 }
 
 public final class com/xemantic/openapi/SecuritySchemeBuilderKt {
 	public static final fun SecurityScheme (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/SecurityScheme;
 	public static final fun copy (Lcom/xemantic/openapi/SecurityScheme;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/SecurityScheme;
+}
+
+public abstract class com/xemantic/openapi/SecuritySchemeType {
+	public static final field Companion Lcom/xemantic/openapi/SecuritySchemeType$Companion;
+	public synthetic fun <init> (Ljava/lang/String;Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+	public final fun getName ()Ljava/lang/String;
+	public final fun toString ()Ljava/lang/String;
+}
+
+public final class com/xemantic/openapi/SecuritySchemeType$ApiKey : com/xemantic/openapi/SecuritySchemeType {
+	public static final field INSTANCE Lcom/xemantic/openapi/SecuritySchemeType$ApiKey;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/SecuritySchemeType$Companion {
+	public final fun of (Ljava/lang/String;)Lcom/xemantic/openapi/SecuritySchemeType;
+	public final fun serializer ()Lkotlinx/serialization/KSerializer;
+}
+
+public final class com/xemantic/openapi/SecuritySchemeType$Http : com/xemantic/openapi/SecuritySchemeType {
+	public static final field INSTANCE Lcom/xemantic/openapi/SecuritySchemeType$Http;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/SecuritySchemeType$MutualTls : com/xemantic/openapi/SecuritySchemeType {
+	public static final field INSTANCE Lcom/xemantic/openapi/SecuritySchemeType$MutualTls;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/SecuritySchemeType$OAuth2 : com/xemantic/openapi/SecuritySchemeType {
+	public static final field INSTANCE Lcom/xemantic/openapi/SecuritySchemeType$OAuth2;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/SecuritySchemeType$OpenIdConnect : com/xemantic/openapi/SecuritySchemeType {
+	public static final field INSTANCE Lcom/xemantic/openapi/SecuritySchemeType$OpenIdConnect;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
+}
+
+public final class com/xemantic/openapi/SecuritySchemeType$Unknown : com/xemantic/openapi/SecuritySchemeType {
+	public fun equals (Ljava/lang/Object;)Z
+	public fun hashCode ()I
 }
 
 public final class com/xemantic/openapi/Server {
@@ -1240,6 +1415,7 @@ public final class com/xemantic/openapi/XmlBuilder {
 
 public final class com/xemantic/openapi/XmlBuilderKt {
 	public static final fun Xml (Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Xml;
+	public static synthetic fun Xml$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/xemantic/openapi/Xml;
 	public static final fun copy (Lcom/xemantic/openapi/Xml;Lkotlin/jvm/functions/Function1;)Lcom/xemantic/openapi/Xml;
 }
 

@@ -93,6 +93,11 @@ see [DEVELOPMENT.md](DEVELOPMENT.md#markdown-soft-wrapping-in-the-ide) for how t
   a keyword OpenAPI adds to its Schema Object stays in the `unknownProperties` of the schema,
   and is declared here as a `SchemaKeyword` (`SchemaKeywords.kt`), with extension properties on `JsonSchema` and `JsonSchemaBuilder`, and an entry in `OpenApiVocabulary` —
   without the latter `diagnostics()` reports it as unknown.
+- A field whose set of values the specification extends between versions (`in`, `style`, the `type` of a security scheme) is never a `String` or an `enum`,
+  but a sealed class with an `Unknown` fallback (`Values.kt`), following the compatibility conventions of xemantic-json-schema (`SchemaFormat`) —
+  a new one also needs a check in `DiagnosticsCollector`, or its unknown values are not reported as `UNKNOWN_VALUE`.
+  The `scheme` of a security scheme stays a `String` on purpose: the names of HTTP authentication schemes are case-insensitive,
+  so `Bearer` would become an `Unknown` next to the `bearer` object, or lose its spelling in the round trip.
 - A `Regex` used with `matches()` in `commonMain` must be explicitly anchored (`^(?:a|b)$`) when it contains a top-level alternation:
   Kotlin/JS resolves `matches` through the leftmost match, so the first branch wins on a prefix and the whole-input check fails (`0x1F` matched `[0-9]+|0x[0-9a-fA-F]+` as `0`) — the JVM backtracks across the branches and never shows it,
   so a JVM-only test run is not enough evidence for a regex change.

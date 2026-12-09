@@ -23,10 +23,12 @@ import kotlinx.serialization.json.JsonElement
 /**
  * The [Security Scheme Object](https://spec.openapis.org/oas/v3.2.0.html#security-scheme-object).
  *
- * @property type the type of the scheme: `apiKey`, `http`, `mutualTLS` (OpenAPI 3.1), `oauth2` or `openIdConnect`.
+ * @property type the type of the scheme.
  * @property name the name of the header, query parameter or cookie of an `apiKey`.
- * @property location the `in` field: where the `apiKey` is, one of `query`, `header` or `cookie`.
- * @property scheme the HTTP authentication scheme of an `http` scheme, e.g. `bearer`.
+ * @property location the `in` field: where the `apiKey` is, one of [ParameterLocation.Query],
+ *   [ParameterLocation.Header] or [ParameterLocation.Cookie].
+ * @property scheme the HTTP authentication scheme of an `http` scheme, e.g. `bearer` —
+ *   a string, as the names of the schemes are case-insensitive, and come from a registry of IANA.
  * @property bearerFormat the format of a `bearer` token, e.g. `JWT`.
  * @property flows the flows of an `oauth2` scheme.
  * @property openIdConnectUrl the discovery URL of an `openIdConnect` scheme.
@@ -36,10 +38,10 @@ import kotlinx.serialization.json.JsonElement
 @Serializable(with = SecuritySchemeSerializer::class)
 @DataApi
 public class SecurityScheme(
-    public val type: String,
+    public val type: SecuritySchemeType,
     public val description: String? = null,
     public val name: String? = null,
-    public val location: String? = null,
+    public val location: ParameterLocation? = null,
     public val scheme: String? = null,
     public val bearerFormat: String? = null,
     public val flows: OAuthFlows? = null,

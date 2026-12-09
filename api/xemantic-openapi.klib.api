@@ -212,7 +212,7 @@ final class com.xemantic.openapi/Encoding { // com.xemantic.openapi/Encoding|nul
     final val prefixEncoding // com.xemantic.openapi/Encoding.prefixEncoding|{}prefixEncoding[0]
         final fun <get-prefixEncoding>(): kotlin.collections/List<com.xemantic.openapi/Encoding>? // com.xemantic.openapi/Encoding.prefixEncoding.<get-prefixEncoding>|<get-prefixEncoding>(){}[0]
     final val style // com.xemantic.openapi/Encoding.style|{}style[0]
-        final fun <get-style>(): kotlin/String? // com.xemantic.openapi/Encoding.style.<get-style>|<get-style>(){}[0]
+        final fun <get-style>(): com.xemantic.openapi/ParameterStyle? // com.xemantic.openapi/Encoding.style.<get-style>|<get-style>(){}[0]
     final val unknownProperties // com.xemantic.openapi/Encoding.unknownProperties|{}unknownProperties[0]
         final fun <get-unknownProperties>(): kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>? // com.xemantic.openapi/Encoding.unknownProperties.<get-unknownProperties>|<get-unknownProperties>(){}[0]
 
@@ -251,8 +251,8 @@ final class com.xemantic.openapi/EncodingBuilder { // com.xemantic.openapi/Encod
         final fun <get-prefixEncoding>(): kotlin.collections/List<com.xemantic.openapi/Encoding>? // com.xemantic.openapi/EncodingBuilder.prefixEncoding.<get-prefixEncoding>|<get-prefixEncoding>(){}[0]
         final fun <set-prefixEncoding>(kotlin.collections/List<com.xemantic.openapi/Encoding>?) // com.xemantic.openapi/EncodingBuilder.prefixEncoding.<set-prefixEncoding>|<set-prefixEncoding>(kotlin.collections.List<com.xemantic.openapi.Encoding>?){}[0]
     final var style // com.xemantic.openapi/EncodingBuilder.style|{}style[0]
-        final fun <get-style>(): kotlin/String? // com.xemantic.openapi/EncodingBuilder.style.<get-style>|<get-style>(){}[0]
-        final fun <set-style>(kotlin/String?) // com.xemantic.openapi/EncodingBuilder.style.<set-style>|<set-style>(kotlin.String?){}[0]
+        final fun <get-style>(): com.xemantic.openapi/ParameterStyle? // com.xemantic.openapi/EncodingBuilder.style.<get-style>|<get-style>(){}[0]
+        final fun <set-style>(com.xemantic.openapi/ParameterStyle?) // com.xemantic.openapi/EncodingBuilder.style.<set-style>|<set-style>(com.xemantic.openapi.ParameterStyle?){}[0]
     final var unknownProperties // com.xemantic.openapi/EncodingBuilder.unknownProperties|{}unknownProperties[0]
         final fun <get-unknownProperties>(): kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>? // com.xemantic.openapi/EncodingBuilder.unknownProperties.<get-unknownProperties>|<get-unknownProperties>(){}[0]
         final fun <set-unknownProperties>(kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>?) // com.xemantic.openapi/EncodingBuilder.unknownProperties.<set-unknownProperties>|<set-unknownProperties>(kotlin.collections.Map<kotlin.String,kotlinx.serialization.json.JsonElement>?){}[0]
@@ -366,7 +366,7 @@ final class com.xemantic.openapi/Header : com.xemantic.openapi/Referenceable<com
     final val schema // com.xemantic.openapi/Header.schema|{}schema[0]
         final fun <get-schema>(): com.xemantic.json.schema/Schema? // com.xemantic.openapi/Header.schema.<get-schema>|<get-schema>(){}[0]
     final val style // com.xemantic.openapi/Header.style|{}style[0]
-        final fun <get-style>(): kotlin/String? // com.xemantic.openapi/Header.style.<get-style>|<get-style>(){}[0]
+        final fun <get-style>(): com.xemantic.openapi/ParameterStyle? // com.xemantic.openapi/Header.style.<get-style>|<get-style>(){}[0]
     final val unknownProperties // com.xemantic.openapi/Header.unknownProperties|{}unknownProperties[0]
         final fun <get-unknownProperties>(): kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>? // com.xemantic.openapi/Header.unknownProperties.<get-unknownProperties>|<get-unknownProperties>(){}[0]
 
@@ -408,8 +408,8 @@ final class com.xemantic.openapi/HeaderBuilder { // com.xemantic.openapi/HeaderB
         final fun <get-schema>(): com.xemantic.json.schema/Schema? // com.xemantic.openapi/HeaderBuilder.schema.<get-schema>|<get-schema>(){}[0]
         final fun <set-schema>(com.xemantic.json.schema/Schema?) // com.xemantic.openapi/HeaderBuilder.schema.<set-schema>|<set-schema>(com.xemantic.json.schema.Schema?){}[0]
     final var style // com.xemantic.openapi/HeaderBuilder.style|{}style[0]
-        final fun <get-style>(): kotlin/String? // com.xemantic.openapi/HeaderBuilder.style.<get-style>|<get-style>(){}[0]
-        final fun <set-style>(kotlin/String?) // com.xemantic.openapi/HeaderBuilder.style.<set-style>|<set-style>(kotlin.String?){}[0]
+        final fun <get-style>(): com.xemantic.openapi/ParameterStyle? // com.xemantic.openapi/HeaderBuilder.style.<get-style>|<get-style>(){}[0]
+        final fun <set-style>(com.xemantic.openapi/ParameterStyle?) // com.xemantic.openapi/HeaderBuilder.style.<set-style>|<set-style>(com.xemantic.openapi.ParameterStyle?){}[0]
     final var unknownProperties // com.xemantic.openapi/HeaderBuilder.unknownProperties|{}unknownProperties[0]
         final fun <get-unknownProperties>(): kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>? // com.xemantic.openapi/HeaderBuilder.unknownProperties.<get-unknownProperties>|<get-unknownProperties>(){}[0]
         final fun <set-unknownProperties>(kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>?) // com.xemantic.openapi/HeaderBuilder.unknownProperties.<set-unknownProperties>|<set-unknownProperties>(kotlin.collections.Map<kotlin.String,kotlinx.serialization.json.JsonElement>?){}[0]
@@ -907,7 +907,7 @@ final class com.xemantic.openapi/Parameter : com.xemantic.openapi/Referenceable<
     final val extensions // com.xemantic.openapi/Parameter.extensions|{}extensions[0]
         final fun <get-extensions>(): kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>? // com.xemantic.openapi/Parameter.extensions.<get-extensions>|<get-extensions>(){}[0]
     final val location // com.xemantic.openapi/Parameter.location|{}location[0]
-        final fun <get-location>(): kotlin/String // com.xemantic.openapi/Parameter.location.<get-location>|<get-location>(){}[0]
+        final fun <get-location>(): com.xemantic.openapi/ParameterLocation // com.xemantic.openapi/Parameter.location.<get-location>|<get-location>(){}[0]
     final val name // com.xemantic.openapi/Parameter.name|{}name[0]
         final fun <get-name>(): kotlin/String // com.xemantic.openapi/Parameter.name.<get-name>|<get-name>(){}[0]
     final val required // com.xemantic.openapi/Parameter.required|{}required[0]
@@ -915,7 +915,7 @@ final class com.xemantic.openapi/Parameter : com.xemantic.openapi/Referenceable<
     final val schema // com.xemantic.openapi/Parameter.schema|{}schema[0]
         final fun <get-schema>(): com.xemantic.json.schema/Schema? // com.xemantic.openapi/Parameter.schema.<get-schema>|<get-schema>(){}[0]
     final val style // com.xemantic.openapi/Parameter.style|{}style[0]
-        final fun <get-style>(): kotlin/String? // com.xemantic.openapi/Parameter.style.<get-style>|<get-style>(){}[0]
+        final fun <get-style>(): com.xemantic.openapi/ParameterStyle? // com.xemantic.openapi/Parameter.style.<get-style>|<get-style>(){}[0]
     final val unknownProperties // com.xemantic.openapi/Parameter.unknownProperties|{}unknownProperties[0]
         final fun <get-unknownProperties>(): kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>? // com.xemantic.openapi/Parameter.unknownProperties.<get-unknownProperties>|<get-unknownProperties>(){}[0]
 
@@ -957,8 +957,8 @@ final class com.xemantic.openapi/ParameterBuilder { // com.xemantic.openapi/Para
         final fun <get-extensions>(): kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>? // com.xemantic.openapi/ParameterBuilder.extensions.<get-extensions>|<get-extensions>(){}[0]
         final fun <set-extensions>(kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>?) // com.xemantic.openapi/ParameterBuilder.extensions.<set-extensions>|<set-extensions>(kotlin.collections.Map<kotlin.String,kotlinx.serialization.json.JsonElement>?){}[0]
     final var location // com.xemantic.openapi/ParameterBuilder.location|{}location[0]
-        final fun <get-location>(): kotlin/String? // com.xemantic.openapi/ParameterBuilder.location.<get-location>|<get-location>(){}[0]
-        final fun <set-location>(kotlin/String?) // com.xemantic.openapi/ParameterBuilder.location.<set-location>|<set-location>(kotlin.String?){}[0]
+        final fun <get-location>(): com.xemantic.openapi/ParameterLocation? // com.xemantic.openapi/ParameterBuilder.location.<get-location>|<get-location>(){}[0]
+        final fun <set-location>(com.xemantic.openapi/ParameterLocation?) // com.xemantic.openapi/ParameterBuilder.location.<set-location>|<set-location>(com.xemantic.openapi.ParameterLocation?){}[0]
     final var name // com.xemantic.openapi/ParameterBuilder.name|{}name[0]
         final fun <get-name>(): kotlin/String? // com.xemantic.openapi/ParameterBuilder.name.<get-name>|<get-name>(){}[0]
         final fun <set-name>(kotlin/String?) // com.xemantic.openapi/ParameterBuilder.name.<set-name>|<set-name>(kotlin.String?){}[0]
@@ -969,8 +969,8 @@ final class com.xemantic.openapi/ParameterBuilder { // com.xemantic.openapi/Para
         final fun <get-schema>(): com.xemantic.json.schema/Schema? // com.xemantic.openapi/ParameterBuilder.schema.<get-schema>|<get-schema>(){}[0]
         final fun <set-schema>(com.xemantic.json.schema/Schema?) // com.xemantic.openapi/ParameterBuilder.schema.<set-schema>|<set-schema>(com.xemantic.json.schema.Schema?){}[0]
     final var style // com.xemantic.openapi/ParameterBuilder.style|{}style[0]
-        final fun <get-style>(): kotlin/String? // com.xemantic.openapi/ParameterBuilder.style.<get-style>|<get-style>(){}[0]
-        final fun <set-style>(kotlin/String?) // com.xemantic.openapi/ParameterBuilder.style.<set-style>|<set-style>(kotlin.String?){}[0]
+        final fun <get-style>(): com.xemantic.openapi/ParameterStyle? // com.xemantic.openapi/ParameterBuilder.style.<get-style>|<get-style>(){}[0]
+        final fun <set-style>(com.xemantic.openapi/ParameterStyle?) // com.xemantic.openapi/ParameterBuilder.style.<set-style>|<set-style>(com.xemantic.openapi.ParameterStyle?){}[0]
     final var unknownProperties // com.xemantic.openapi/ParameterBuilder.unknownProperties|{}unknownProperties[0]
         final fun <get-unknownProperties>(): kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>? // com.xemantic.openapi/ParameterBuilder.unknownProperties.<get-unknownProperties>|<get-unknownProperties>(){}[0]
         final fun <set-unknownProperties>(kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>?) // com.xemantic.openapi/ParameterBuilder.unknownProperties.<set-unknownProperties>|<set-unknownProperties>(kotlin.collections.Map<kotlin.String,kotlinx.serialization.json.JsonElement>?){}[0]
@@ -1277,7 +1277,7 @@ final class com.xemantic.openapi/SecurityScheme : com.xemantic.openapi/Reference
     final val flows // com.xemantic.openapi/SecurityScheme.flows|{}flows[0]
         final fun <get-flows>(): com.xemantic.openapi/OAuthFlows? // com.xemantic.openapi/SecurityScheme.flows.<get-flows>|<get-flows>(){}[0]
     final val location // com.xemantic.openapi/SecurityScheme.location|{}location[0]
-        final fun <get-location>(): kotlin/String? // com.xemantic.openapi/SecurityScheme.location.<get-location>|<get-location>(){}[0]
+        final fun <get-location>(): com.xemantic.openapi/ParameterLocation? // com.xemantic.openapi/SecurityScheme.location.<get-location>|<get-location>(){}[0]
     final val name // com.xemantic.openapi/SecurityScheme.name|{}name[0]
         final fun <get-name>(): kotlin/String? // com.xemantic.openapi/SecurityScheme.name.<get-name>|<get-name>(){}[0]
     final val oauth2MetadataUrl // com.xemantic.openapi/SecurityScheme.oauth2MetadataUrl|{}oauth2MetadataUrl[0]
@@ -1287,7 +1287,7 @@ final class com.xemantic.openapi/SecurityScheme : com.xemantic.openapi/Reference
     final val scheme // com.xemantic.openapi/SecurityScheme.scheme|{}scheme[0]
         final fun <get-scheme>(): kotlin/String? // com.xemantic.openapi/SecurityScheme.scheme.<get-scheme>|<get-scheme>(){}[0]
     final val type // com.xemantic.openapi/SecurityScheme.type|{}type[0]
-        final fun <get-type>(): kotlin/String // com.xemantic.openapi/SecurityScheme.type.<get-type>|<get-type>(){}[0]
+        final fun <get-type>(): com.xemantic.openapi/SecuritySchemeType // com.xemantic.openapi/SecurityScheme.type.<get-type>|<get-type>(){}[0]
     final val unknownProperties // com.xemantic.openapi/SecurityScheme.unknownProperties|{}unknownProperties[0]
         final fun <get-unknownProperties>(): kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>? // com.xemantic.openapi/SecurityScheme.unknownProperties.<get-unknownProperties>|<get-unknownProperties>(){}[0]
 
@@ -1317,8 +1317,8 @@ final class com.xemantic.openapi/SecuritySchemeBuilder { // com.xemantic.openapi
         final fun <get-flows>(): com.xemantic.openapi/OAuthFlows? // com.xemantic.openapi/SecuritySchemeBuilder.flows.<get-flows>|<get-flows>(){}[0]
         final fun <set-flows>(com.xemantic.openapi/OAuthFlows?) // com.xemantic.openapi/SecuritySchemeBuilder.flows.<set-flows>|<set-flows>(com.xemantic.openapi.OAuthFlows?){}[0]
     final var location // com.xemantic.openapi/SecuritySchemeBuilder.location|{}location[0]
-        final fun <get-location>(): kotlin/String? // com.xemantic.openapi/SecuritySchemeBuilder.location.<get-location>|<get-location>(){}[0]
-        final fun <set-location>(kotlin/String?) // com.xemantic.openapi/SecuritySchemeBuilder.location.<set-location>|<set-location>(kotlin.String?){}[0]
+        final fun <get-location>(): com.xemantic.openapi/ParameterLocation? // com.xemantic.openapi/SecuritySchemeBuilder.location.<get-location>|<get-location>(){}[0]
+        final fun <set-location>(com.xemantic.openapi/ParameterLocation?) // com.xemantic.openapi/SecuritySchemeBuilder.location.<set-location>|<set-location>(com.xemantic.openapi.ParameterLocation?){}[0]
     final var name // com.xemantic.openapi/SecuritySchemeBuilder.name|{}name[0]
         final fun <get-name>(): kotlin/String? // com.xemantic.openapi/SecuritySchemeBuilder.name.<get-name>|<get-name>(){}[0]
         final fun <set-name>(kotlin/String?) // com.xemantic.openapi/SecuritySchemeBuilder.name.<set-name>|<set-name>(kotlin.String?){}[0]
@@ -1332,8 +1332,8 @@ final class com.xemantic.openapi/SecuritySchemeBuilder { // com.xemantic.openapi
         final fun <get-scheme>(): kotlin/String? // com.xemantic.openapi/SecuritySchemeBuilder.scheme.<get-scheme>|<get-scheme>(){}[0]
         final fun <set-scheme>(kotlin/String?) // com.xemantic.openapi/SecuritySchemeBuilder.scheme.<set-scheme>|<set-scheme>(kotlin.String?){}[0]
     final var type // com.xemantic.openapi/SecuritySchemeBuilder.type|{}type[0]
-        final fun <get-type>(): kotlin/String? // com.xemantic.openapi/SecuritySchemeBuilder.type.<get-type>|<get-type>(){}[0]
-        final fun <set-type>(kotlin/String?) // com.xemantic.openapi/SecuritySchemeBuilder.type.<set-type>|<set-type>(kotlin.String?){}[0]
+        final fun <get-type>(): com.xemantic.openapi/SecuritySchemeType? // com.xemantic.openapi/SecuritySchemeBuilder.type.<get-type>|<get-type>(){}[0]
+        final fun <set-type>(com.xemantic.openapi/SecuritySchemeType?) // com.xemantic.openapi/SecuritySchemeBuilder.type.<set-type>|<set-type>(com.xemantic.openapi.SecuritySchemeType?){}[0]
     final var unknownProperties // com.xemantic.openapi/SecuritySchemeBuilder.unknownProperties|{}unknownProperties[0]
         final fun <get-unknownProperties>(): kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>? // com.xemantic.openapi/SecuritySchemeBuilder.unknownProperties.<get-unknownProperties>|<get-unknownProperties>(){}[0]
         final fun <set-unknownProperties>(kotlin.collections/Map<kotlin/String, kotlinx.serialization.json/JsonElement>?) // com.xemantic.openapi/SecuritySchemeBuilder.unknownProperties.<set-unknownProperties>|<set-unknownProperties>(kotlin.collections.Map<kotlin.String,kotlinx.serialization.json.JsonElement>?){}[0]
@@ -1530,6 +1530,147 @@ final class com.xemantic.openapi/XmlBuilder { // com.xemantic.openapi/XmlBuilder
         final fun <set-wrapped>(kotlin/Boolean?) // com.xemantic.openapi/XmlBuilder.wrapped.<set-wrapped>|<set-wrapped>(kotlin.Boolean?){}[0]
 }
 
+sealed class com.xemantic.openapi/ParameterLocation { // com.xemantic.openapi/ParameterLocation|null[0]
+    final val name // com.xemantic.openapi/ParameterLocation.name|{}name[0]
+        final fun <get-name>(): kotlin/String // com.xemantic.openapi/ParameterLocation.name.<get-name>|<get-name>(){}[0]
+
+    final fun toString(): kotlin/String // com.xemantic.openapi/ParameterLocation.toString|toString(){}[0]
+
+    final class Unknown : com.xemantic.openapi/ParameterLocation { // com.xemantic.openapi/ParameterLocation.Unknown|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterLocation.Unknown.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterLocation.Unknown.hashCode|hashCode(){}[0]
+    }
+
+    final object Companion { // com.xemantic.openapi/ParameterLocation.Companion|null[0]
+        final fun of(kotlin/String): com.xemantic.openapi/ParameterLocation // com.xemantic.openapi/ParameterLocation.Companion.of|of(kotlin.String){}[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<com.xemantic.openapi/ParameterLocation> // com.xemantic.openapi/ParameterLocation.Companion.serializer|serializer(){}[0]
+    }
+
+    final object Cookie : com.xemantic.openapi/ParameterLocation { // com.xemantic.openapi/ParameterLocation.Cookie|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterLocation.Cookie.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterLocation.Cookie.hashCode|hashCode(){}[0]
+    }
+
+    final object Header : com.xemantic.openapi/ParameterLocation { // com.xemantic.openapi/ParameterLocation.Header|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterLocation.Header.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterLocation.Header.hashCode|hashCode(){}[0]
+    }
+
+    final object Path : com.xemantic.openapi/ParameterLocation { // com.xemantic.openapi/ParameterLocation.Path|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterLocation.Path.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterLocation.Path.hashCode|hashCode(){}[0]
+    }
+
+    final object Query : com.xemantic.openapi/ParameterLocation { // com.xemantic.openapi/ParameterLocation.Query|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterLocation.Query.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterLocation.Query.hashCode|hashCode(){}[0]
+    }
+
+    final object Querystring : com.xemantic.openapi/ParameterLocation { // com.xemantic.openapi/ParameterLocation.Querystring|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterLocation.Querystring.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterLocation.Querystring.hashCode|hashCode(){}[0]
+    }
+}
+
+sealed class com.xemantic.openapi/ParameterStyle { // com.xemantic.openapi/ParameterStyle|null[0]
+    final val name // com.xemantic.openapi/ParameterStyle.name|{}name[0]
+        final fun <get-name>(): kotlin/String // com.xemantic.openapi/ParameterStyle.name.<get-name>|<get-name>(){}[0]
+
+    final fun toString(): kotlin/String // com.xemantic.openapi/ParameterStyle.toString|toString(){}[0]
+
+    final class Unknown : com.xemantic.openapi/ParameterStyle { // com.xemantic.openapi/ParameterStyle.Unknown|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterStyle.Unknown.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterStyle.Unknown.hashCode|hashCode(){}[0]
+    }
+
+    final object Companion { // com.xemantic.openapi/ParameterStyle.Companion|null[0]
+        final fun of(kotlin/String): com.xemantic.openapi/ParameterStyle // com.xemantic.openapi/ParameterStyle.Companion.of|of(kotlin.String){}[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<com.xemantic.openapi/ParameterStyle> // com.xemantic.openapi/ParameterStyle.Companion.serializer|serializer(){}[0]
+    }
+
+    final object Cookie : com.xemantic.openapi/ParameterStyle { // com.xemantic.openapi/ParameterStyle.Cookie|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterStyle.Cookie.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterStyle.Cookie.hashCode|hashCode(){}[0]
+    }
+
+    final object DeepObject : com.xemantic.openapi/ParameterStyle { // com.xemantic.openapi/ParameterStyle.DeepObject|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterStyle.DeepObject.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterStyle.DeepObject.hashCode|hashCode(){}[0]
+    }
+
+    final object Form : com.xemantic.openapi/ParameterStyle { // com.xemantic.openapi/ParameterStyle.Form|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterStyle.Form.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterStyle.Form.hashCode|hashCode(){}[0]
+    }
+
+    final object Label : com.xemantic.openapi/ParameterStyle { // com.xemantic.openapi/ParameterStyle.Label|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterStyle.Label.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterStyle.Label.hashCode|hashCode(){}[0]
+    }
+
+    final object Matrix : com.xemantic.openapi/ParameterStyle { // com.xemantic.openapi/ParameterStyle.Matrix|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterStyle.Matrix.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterStyle.Matrix.hashCode|hashCode(){}[0]
+    }
+
+    final object PipeDelimited : com.xemantic.openapi/ParameterStyle { // com.xemantic.openapi/ParameterStyle.PipeDelimited|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterStyle.PipeDelimited.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterStyle.PipeDelimited.hashCode|hashCode(){}[0]
+    }
+
+    final object Simple : com.xemantic.openapi/ParameterStyle { // com.xemantic.openapi/ParameterStyle.Simple|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterStyle.Simple.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterStyle.Simple.hashCode|hashCode(){}[0]
+    }
+
+    final object SpaceDelimited : com.xemantic.openapi/ParameterStyle { // com.xemantic.openapi/ParameterStyle.SpaceDelimited|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/ParameterStyle.SpaceDelimited.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/ParameterStyle.SpaceDelimited.hashCode|hashCode(){}[0]
+    }
+}
+
+sealed class com.xemantic.openapi/SecuritySchemeType { // com.xemantic.openapi/SecuritySchemeType|null[0]
+    final val name // com.xemantic.openapi/SecuritySchemeType.name|{}name[0]
+        final fun <get-name>(): kotlin/String // com.xemantic.openapi/SecuritySchemeType.name.<get-name>|<get-name>(){}[0]
+
+    final fun toString(): kotlin/String // com.xemantic.openapi/SecuritySchemeType.toString|toString(){}[0]
+
+    final class Unknown : com.xemantic.openapi/SecuritySchemeType { // com.xemantic.openapi/SecuritySchemeType.Unknown|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/SecuritySchemeType.Unknown.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/SecuritySchemeType.Unknown.hashCode|hashCode(){}[0]
+    }
+
+    final object ApiKey : com.xemantic.openapi/SecuritySchemeType { // com.xemantic.openapi/SecuritySchemeType.ApiKey|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/SecuritySchemeType.ApiKey.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/SecuritySchemeType.ApiKey.hashCode|hashCode(){}[0]
+    }
+
+    final object Companion { // com.xemantic.openapi/SecuritySchemeType.Companion|null[0]
+        final fun of(kotlin/String): com.xemantic.openapi/SecuritySchemeType // com.xemantic.openapi/SecuritySchemeType.Companion.of|of(kotlin.String){}[0]
+        final fun serializer(): kotlinx.serialization/KSerializer<com.xemantic.openapi/SecuritySchemeType> // com.xemantic.openapi/SecuritySchemeType.Companion.serializer|serializer(){}[0]
+    }
+
+    final object Http : com.xemantic.openapi/SecuritySchemeType { // com.xemantic.openapi/SecuritySchemeType.Http|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/SecuritySchemeType.Http.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/SecuritySchemeType.Http.hashCode|hashCode(){}[0]
+    }
+
+    final object MutualTls : com.xemantic.openapi/SecuritySchemeType { // com.xemantic.openapi/SecuritySchemeType.MutualTls|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/SecuritySchemeType.MutualTls.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/SecuritySchemeType.MutualTls.hashCode|hashCode(){}[0]
+    }
+
+    final object OAuth2 : com.xemantic.openapi/SecuritySchemeType { // com.xemantic.openapi/SecuritySchemeType.OAuth2|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/SecuritySchemeType.OAuth2.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/SecuritySchemeType.OAuth2.hashCode|hashCode(){}[0]
+    }
+
+    final object OpenIdConnect : com.xemantic.openapi/SecuritySchemeType { // com.xemantic.openapi/SecuritySchemeType.OpenIdConnect|null[0]
+        final fun equals(kotlin/Any?): kotlin/Boolean // com.xemantic.openapi/SecuritySchemeType.OpenIdConnect.equals|equals(kotlin.Any?){}[0]
+        final fun hashCode(): kotlin/Int // com.xemantic.openapi/SecuritySchemeType.OpenIdConnect.hashCode|hashCode(){}[0]
+    }
+}
+
 final val com.xemantic.openapi/DiscriminatorKeyword // com.xemantic.openapi/DiscriminatorKeyword|{}DiscriminatorKeyword[0]
     final fun <get-DiscriminatorKeyword>(): com.xemantic.json.schema/SchemaKeyword<com.xemantic.openapi/Discriminator> // com.xemantic.openapi/DiscriminatorKeyword.<get-DiscriminatorKeyword>|<get-DiscriminatorKeyword>(){}[0]
 final val com.xemantic.openapi/ExampleKeyword // com.xemantic.openapi/ExampleKeyword|{}ExampleKeyword[0]
@@ -1600,31 +1741,31 @@ final fun (com.xemantic.openapi/Server).com.xemantic.openapi/copy(kotlin/Functio
 final fun (com.xemantic.openapi/ServerVariable).com.xemantic.openapi/copy(kotlin/Function1<com.xemantic.openapi/ServerVariableBuilder, kotlin/Unit>): com.xemantic.openapi/ServerVariable // com.xemantic.openapi/copy|copy@com.xemantic.openapi.ServerVariable(kotlin.Function1<com.xemantic.openapi.ServerVariableBuilder,kotlin.Unit>){}[0]
 final fun (com.xemantic.openapi/Tag).com.xemantic.openapi/copy(kotlin/Function1<com.xemantic.openapi/TagBuilder, kotlin/Unit>): com.xemantic.openapi/Tag // com.xemantic.openapi/copy|copy@com.xemantic.openapi.Tag(kotlin.Function1<com.xemantic.openapi.TagBuilder,kotlin.Unit>){}[0]
 final fun (com.xemantic.openapi/Xml).com.xemantic.openapi/copy(kotlin/Function1<com.xemantic.openapi/XmlBuilder, kotlin/Unit>): com.xemantic.openapi/Xml // com.xemantic.openapi/copy|copy@com.xemantic.openapi.Xml(kotlin.Function1<com.xemantic.openapi.XmlBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/Callback(kotlin/Function1<com.xemantic.openapi/CallbackBuilder, kotlin/Unit>): com.xemantic.openapi/Callback // com.xemantic.openapi/Callback|Callback(kotlin.Function1<com.xemantic.openapi.CallbackBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/Components(kotlin/Function1<com.xemantic.openapi/ComponentsBuilder, kotlin/Unit>): com.xemantic.openapi/Components // com.xemantic.openapi/Components|Components(kotlin.Function1<com.xemantic.openapi.ComponentsBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/Contact(kotlin/Function1<com.xemantic.openapi/ContactBuilder, kotlin/Unit>): com.xemantic.openapi/Contact // com.xemantic.openapi/Contact|Contact(kotlin.Function1<com.xemantic.openapi.ContactBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/Callback(kotlin/Function1<com.xemantic.openapi/CallbackBuilder, kotlin/Unit> = ...): com.xemantic.openapi/Callback // com.xemantic.openapi/Callback|Callback(kotlin.Function1<com.xemantic.openapi.CallbackBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/Components(kotlin/Function1<com.xemantic.openapi/ComponentsBuilder, kotlin/Unit> = ...): com.xemantic.openapi/Components // com.xemantic.openapi/Components|Components(kotlin.Function1<com.xemantic.openapi.ComponentsBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/Contact(kotlin/Function1<com.xemantic.openapi/ContactBuilder, kotlin/Unit> = ...): com.xemantic.openapi/Contact // com.xemantic.openapi/Contact|Contact(kotlin.Function1<com.xemantic.openapi.ContactBuilder,kotlin.Unit>){}[0]
 final fun com.xemantic.openapi/Discriminator(kotlin/Function1<com.xemantic.openapi/DiscriminatorBuilder, kotlin/Unit>): com.xemantic.openapi/Discriminator // com.xemantic.openapi/Discriminator|Discriminator(kotlin.Function1<com.xemantic.openapi.DiscriminatorBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/Encoding(kotlin/Function1<com.xemantic.openapi/EncodingBuilder, kotlin/Unit>): com.xemantic.openapi/Encoding // com.xemantic.openapi/Encoding|Encoding(kotlin.Function1<com.xemantic.openapi.EncodingBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/Example(kotlin/Function1<com.xemantic.openapi/ExampleBuilder, kotlin/Unit>): com.xemantic.openapi/Example // com.xemantic.openapi/Example|Example(kotlin.Function1<com.xemantic.openapi.ExampleBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/Encoding(kotlin/Function1<com.xemantic.openapi/EncodingBuilder, kotlin/Unit> = ...): com.xemantic.openapi/Encoding // com.xemantic.openapi/Encoding|Encoding(kotlin.Function1<com.xemantic.openapi.EncodingBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/Example(kotlin/Function1<com.xemantic.openapi/ExampleBuilder, kotlin/Unit> = ...): com.xemantic.openapi/Example // com.xemantic.openapi/Example|Example(kotlin.Function1<com.xemantic.openapi.ExampleBuilder,kotlin.Unit>){}[0]
 final fun com.xemantic.openapi/ExternalDocumentation(kotlin/Function1<com.xemantic.openapi/ExternalDocumentationBuilder, kotlin/Unit>): com.xemantic.openapi/ExternalDocumentation // com.xemantic.openapi/ExternalDocumentation|ExternalDocumentation(kotlin.Function1<com.xemantic.openapi.ExternalDocumentationBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/Header(kotlin/Function1<com.xemantic.openapi/HeaderBuilder, kotlin/Unit>): com.xemantic.openapi/Header // com.xemantic.openapi/Header|Header(kotlin.Function1<com.xemantic.openapi.HeaderBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/Header(kotlin/Function1<com.xemantic.openapi/HeaderBuilder, kotlin/Unit> = ...): com.xemantic.openapi/Header // com.xemantic.openapi/Header|Header(kotlin.Function1<com.xemantic.openapi.HeaderBuilder,kotlin.Unit>){}[0]
 final fun com.xemantic.openapi/Info(kotlin/Function1<com.xemantic.openapi/InfoBuilder, kotlin/Unit>): com.xemantic.openapi/Info // com.xemantic.openapi/Info|Info(kotlin.Function1<com.xemantic.openapi.InfoBuilder,kotlin.Unit>){}[0]
 final fun com.xemantic.openapi/License(kotlin/Function1<com.xemantic.openapi/LicenseBuilder, kotlin/Unit>): com.xemantic.openapi/License // com.xemantic.openapi/License|License(kotlin.Function1<com.xemantic.openapi.LicenseBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/Link(kotlin/Function1<com.xemantic.openapi/LinkBuilder, kotlin/Unit>): com.xemantic.openapi/Link // com.xemantic.openapi/Link|Link(kotlin.Function1<com.xemantic.openapi.LinkBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/MediaType(kotlin/Function1<com.xemantic.openapi/MediaTypeBuilder, kotlin/Unit>): com.xemantic.openapi/MediaType // com.xemantic.openapi/MediaType|MediaType(kotlin.Function1<com.xemantic.openapi.MediaTypeBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/OAuthFlow(kotlin/Function1<com.xemantic.openapi/OAuthFlowBuilder, kotlin/Unit>): com.xemantic.openapi/OAuthFlow // com.xemantic.openapi/OAuthFlow|OAuthFlow(kotlin.Function1<com.xemantic.openapi.OAuthFlowBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/OAuthFlows(kotlin/Function1<com.xemantic.openapi/OAuthFlowsBuilder, kotlin/Unit>): com.xemantic.openapi/OAuthFlows // com.xemantic.openapi/OAuthFlows|OAuthFlows(kotlin.Function1<com.xemantic.openapi.OAuthFlowsBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/Link(kotlin/Function1<com.xemantic.openapi/LinkBuilder, kotlin/Unit> = ...): com.xemantic.openapi/Link // com.xemantic.openapi/Link|Link(kotlin.Function1<com.xemantic.openapi.LinkBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/MediaType(kotlin/Function1<com.xemantic.openapi/MediaTypeBuilder, kotlin/Unit> = ...): com.xemantic.openapi/MediaType // com.xemantic.openapi/MediaType|MediaType(kotlin.Function1<com.xemantic.openapi.MediaTypeBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/OAuthFlow(kotlin/Function1<com.xemantic.openapi/OAuthFlowBuilder, kotlin/Unit> = ...): com.xemantic.openapi/OAuthFlow // com.xemantic.openapi/OAuthFlow|OAuthFlow(kotlin.Function1<com.xemantic.openapi.OAuthFlowBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/OAuthFlows(kotlin/Function1<com.xemantic.openapi/OAuthFlowsBuilder, kotlin/Unit> = ...): com.xemantic.openapi/OAuthFlows // com.xemantic.openapi/OAuthFlows|OAuthFlows(kotlin.Function1<com.xemantic.openapi.OAuthFlowsBuilder,kotlin.Unit>){}[0]
 final fun com.xemantic.openapi/OpenApi(kotlin/Function1<com.xemantic.openapi/OpenApiBuilder, kotlin/Unit>): com.xemantic.openapi/OpenApi // com.xemantic.openapi/OpenApi|OpenApi(kotlin.Function1<com.xemantic.openapi.OpenApiBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/Operation(kotlin/Function1<com.xemantic.openapi/OperationBuilder, kotlin/Unit>): com.xemantic.openapi/Operation // com.xemantic.openapi/Operation|Operation(kotlin.Function1<com.xemantic.openapi.OperationBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/Operation(kotlin/Function1<com.xemantic.openapi/OperationBuilder, kotlin/Unit> = ...): com.xemantic.openapi/Operation // com.xemantic.openapi/Operation|Operation(kotlin.Function1<com.xemantic.openapi.OperationBuilder,kotlin.Unit>){}[0]
 final fun com.xemantic.openapi/Parameter(kotlin/Function1<com.xemantic.openapi/ParameterBuilder, kotlin/Unit>): com.xemantic.openapi/Parameter // com.xemantic.openapi/Parameter|Parameter(kotlin.Function1<com.xemantic.openapi.ParameterBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/PathItem(kotlin/Function1<com.xemantic.openapi/PathItemBuilder, kotlin/Unit>): com.xemantic.openapi/PathItem // com.xemantic.openapi/PathItem|PathItem(kotlin.Function1<com.xemantic.openapi.PathItemBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/Paths(kotlin/Function1<com.xemantic.openapi/PathsBuilder, kotlin/Unit>): com.xemantic.openapi/Paths // com.xemantic.openapi/Paths|Paths(kotlin.Function1<com.xemantic.openapi.PathsBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/PathItem(kotlin/Function1<com.xemantic.openapi/PathItemBuilder, kotlin/Unit> = ...): com.xemantic.openapi/PathItem // com.xemantic.openapi/PathItem|PathItem(kotlin.Function1<com.xemantic.openapi.PathItemBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/Paths(kotlin/Function1<com.xemantic.openapi/PathsBuilder, kotlin/Unit> = ...): com.xemantic.openapi/Paths // com.xemantic.openapi/Paths|Paths(kotlin.Function1<com.xemantic.openapi.PathsBuilder,kotlin.Unit>){}[0]
 final fun com.xemantic.openapi/Reference(kotlin/Function1<com.xemantic.openapi/ReferenceBuilder, kotlin/Unit>): com.xemantic.openapi/Reference // com.xemantic.openapi/Reference|Reference(kotlin.Function1<com.xemantic.openapi.ReferenceBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/RequestBody(kotlin/Function1<com.xemantic.openapi/RequestBodyBuilder, kotlin/Unit>): com.xemantic.openapi/RequestBody // com.xemantic.openapi/RequestBody|RequestBody(kotlin.Function1<com.xemantic.openapi.RequestBodyBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/Response(kotlin/Function1<com.xemantic.openapi/ResponseBuilder, kotlin/Unit>): com.xemantic.openapi/Response // com.xemantic.openapi/Response|Response(kotlin.Function1<com.xemantic.openapi.ResponseBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/Responses(kotlin/Function1<com.xemantic.openapi/ResponsesBuilder, kotlin/Unit>): com.xemantic.openapi/Responses // com.xemantic.openapi/Responses|Responses(kotlin.Function1<com.xemantic.openapi.ResponsesBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/RequestBody(kotlin/Function1<com.xemantic.openapi/RequestBodyBuilder, kotlin/Unit> = ...): com.xemantic.openapi/RequestBody // com.xemantic.openapi/RequestBody|RequestBody(kotlin.Function1<com.xemantic.openapi.RequestBodyBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/Response(kotlin/Function1<com.xemantic.openapi/ResponseBuilder, kotlin/Unit> = ...): com.xemantic.openapi/Response // com.xemantic.openapi/Response|Response(kotlin.Function1<com.xemantic.openapi.ResponseBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/Responses(kotlin/Function1<com.xemantic.openapi/ResponsesBuilder, kotlin/Unit> = ...): com.xemantic.openapi/Responses // com.xemantic.openapi/Responses|Responses(kotlin.Function1<com.xemantic.openapi.ResponsesBuilder,kotlin.Unit>){}[0]
 final fun com.xemantic.openapi/SecurityScheme(kotlin/Function1<com.xemantic.openapi/SecuritySchemeBuilder, kotlin/Unit>): com.xemantic.openapi/SecurityScheme // com.xemantic.openapi/SecurityScheme|SecurityScheme(kotlin.Function1<com.xemantic.openapi.SecuritySchemeBuilder,kotlin.Unit>){}[0]
 final fun com.xemantic.openapi/Server(kotlin/Function1<com.xemantic.openapi/ServerBuilder, kotlin/Unit>): com.xemantic.openapi/Server // com.xemantic.openapi/Server|Server(kotlin.Function1<com.xemantic.openapi.ServerBuilder,kotlin.Unit>){}[0]
 final fun com.xemantic.openapi/ServerVariable(kotlin/Function1<com.xemantic.openapi/ServerVariableBuilder, kotlin/Unit>): com.xemantic.openapi/ServerVariable // com.xemantic.openapi/ServerVariable|ServerVariable(kotlin.Function1<com.xemantic.openapi.ServerVariableBuilder,kotlin.Unit>){}[0]
 final fun com.xemantic.openapi/Tag(kotlin/Function1<com.xemantic.openapi/TagBuilder, kotlin/Unit>): com.xemantic.openapi/Tag // com.xemantic.openapi/Tag|Tag(kotlin.Function1<com.xemantic.openapi.TagBuilder,kotlin.Unit>){}[0]
-final fun com.xemantic.openapi/Xml(kotlin/Function1<com.xemantic.openapi/XmlBuilder, kotlin/Unit>): com.xemantic.openapi/Xml // com.xemantic.openapi/Xml|Xml(kotlin.Function1<com.xemantic.openapi.XmlBuilder,kotlin.Unit>){}[0]
+final fun com.xemantic.openapi/Xml(kotlin/Function1<com.xemantic.openapi/XmlBuilder, kotlin/Unit> = ...): com.xemantic.openapi/Xml // com.xemantic.openapi/Xml|Xml(kotlin.Function1<com.xemantic.openapi.XmlBuilder,kotlin.Unit>){}[0]
